@@ -139,7 +139,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 55,
@@ -213,7 +213,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 62,
@@ -279,7 +279,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 51,
@@ -338,76 +338,13 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 62,
    "verdict": "Merită verificat",
    "exclus": null,
    "firma_cheie": "arka smart parcel lockers",
-   "si_in": [],
-   "alte_surse": []
-  },
-  "bestjobs:52003456": {
-   "id": "bestjobs:52003456",
-   "sursa": "BestJobs",
-   "titlu": "Senior Logistics Manager",
-   "firma": "JOYSONQUIN AUTOMOTIVE SYSTEMS",
-   "firma_confirmata": true,
-   "orase": [
-    "Brașov",
-    "Ghimbav, jud. Brasov, str. DE 301 km 0+200, Brasov"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://www.bestjobs.eu/ro/loc-de-munca/senior-logistics-manager-1",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": null,
-   "expira": null,
-   "nivel_sursa": "Senior (5-10 ani)",
-   "hibrid_sursa": false,
-   "limbi_sursa": [
-    "romana",
-    "engleza"
-   ],
-   "descriere": "We are seeking an experienced Logistics Manager to lead and optimize logistics operations within a dynamic automotive manufacturing environment. This role is central to ensuring smooth production flow, high service levels, and strong alignment between customer demand, production planning, and material availability. \n Qualifications & Experience \n University degree; \n At least 5 years of experience in a similar role, preferably within the automotive or manufacturing industry; \n Strong knowledge of logistics processes and production systems; \n Proven experience with SAP and Supply Chain Management (SCM) principles; \n Knowledge of transport legislation and customer-specific requirements; \n Very good understanding of economic principles relevant to logistics and supply chain operations; \n Proficiency in English, German is an advantage. \n Professional Skills \n End-to-end logistics and supply chain process expertise; \n Production and capacity planning competence; \n KPI management and performance optimization; \n Inventory control and materials management; \n Strong analytical and organizational skills. \n Leadership & Soft Skills \n Proven leadership skills, including delegation, decision-making, motivation, and employee development; \n Excellent communication and interpersonal skills; \n Strong organizational and planning abilities; \n Strategic thinking; \n Effective negotiation techniques and conflict management capabilities. \n Key Responsibilities \n Leads and continuously develops the Logistics Department, ensuring high performance and cross-functional collaboration; \n Develops and executes the organization’s logistics and supply chain strategy aligned with overall business objectives; \n Coordinates and oversees logistics activities including production planning, customer service, order management, material flow, and operative logistics; \n Ensures accurate and efficient production planning in line with agreed capacity, customer requirements, and material availability; \n Develops and manages logistics budgets and control operational expenses; \n Monitors and controls logistics spend, ensuring costs remain within approved budgets while maintaining service levels; \n Makes sure that the customer requirement is directly correlated with the internal production plan and material procurement; \n Identifies and manages logistics risks, including disruption planning, contingency strategies, and compliance exposure; \n Collaborates with other departments in order to align logistics capabilities with growth plans; \n Monitors and achieves key performance indicators (KPIs), including premium freight costs, Days Inventory Outstanding (DIO), on-time delivery, and backlog performance; \n Analyzes data, prepares reports and proposes measures on logistics performance, KPIs; \n Identifies the improvement potential by removing waste from the logistics processes; \n Ensures proper implementation and execution of periodic inventory processes; \n Leads, mentors, and develops the logistics team to build a high-performance, accountable, and engaged organization; \n Defines clear roles, responsibilities, and performance expectations aligned with logistics and business objectivess \n Establishes a culture of continuous improvement, safety, compliance, and customer focus across all logistics functions.",
-   "prima_data": "2026-10-05T17:50:28+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "supply",
-   "nivel": "conducere",
-   "etichete": [],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": -20,
-     "t": "Post de conducere (șef, manager, director)"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    },
-    {
-     "p": 0,
-     "t": "Angajații dau firmei nota 3,1 din 5 (46 păreri pe UndeLucram)"
-    },
-    {
-     "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
-    }
-   ],
-   "scor": 36,
-   "verdict": "Slab",
-   "exclus": "post de conducere",
-   "firma_cheie": "joysonquin automotive systems",
    "si_in": [],
    "alte_surse": []
   },
@@ -469,7 +406,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 34,
@@ -523,7 +460,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 56,
@@ -584,7 +521,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 50,
@@ -653,143 +590,13 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 42,
    "verdict": "Slab",
    "exclus": "post de conducere",
    "firma_cheie": "luxia home",
-   "si_in": [],
-   "alte_surse": []
-  },
-  "bestjobs:52007484": {
-   "id": "bestjobs:52007484",
-   "sursa": "BestJobs",
-   "titlu": "Planificator Productie",
-   "firma": "JOYSONQUIN AUTOMOTIVE SYSTEMS",
-   "firma_confirmata": true,
-   "orase": [
-    "Joysonquin Automotive Systems Romania, Strada DE 301, Ghimbav"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://www.bestjobs.eu/ro/loc-de-munca/planificator-productie-276",
-   "salariu_text": "850 - 940 €/luna",
-   "sal_min": 4292,
-   "sal_max": 4747,
-   "publicat": null,
-   "expira": null,
-   "nivel_sursa": "Middle (2-5 ani)",
-   "hibrid_sursa": false,
-   "limbi_sursa": [
-    "engleza"
-   ],
-   "descriere": "Cerințe: \n Studii universitare finalizate (domeniul tehnic/economic); \n Experiență pe un post similar în industrie (de preferat industria automotive); \n Cunoștințe de lucru ERP (de preferat SAP); \n Cunoștințe principii și metode planificare producție; \n Cunoștinte Supply Chain Management; \n Cunostințe sisteme de livrare (JIT, JIS, Kanban); \n Cerințe specifice ale clientului; \n Engleză – nivel avansat; \n MS Office; \n Excelente abilități de comunicare (scris/vorbit); \n Bune abilități în managementul timpului (organizare, prioritizare, planificare), comunicare. \n Responsabilități: \n Asigură necesarul de piese solicitate de către clienţii de care raspunde printr-o planificare optimă a livrarilor; \n Urmăreşte în permanenţă stadiul îndeplinirii planului de către producţie și că livrarea se face în termenul stabilit, iar dacă sunt semnalate probleme în realizarea lui de către colegii din producție, coordonează rezolvarea acestora; \n Gestionează relaţia cu clienţii finali, cu centrala şi cu firmele de logistică externe ale clientilor (acolo unde este cazul); \n Asigură stocuri optime de piese finite, semifinite şi materii prime / anumite materiale auxiliare; \n Urmăreşte fluctuaţiile cererii clienţilor şi intervine şi semnalează când apar probleme (cantităţi care depășesc capacitatea, piese comandate fără respectarea duratei de aprovizionare etc.); \n Cunoaște și are acces la toate portalurile clienților și la aplicațiile logistice pe care le folosește; \n Se asigură că planificarea si capacitatea producției este adecvată (ținand cont de informațiile primite de la departamentele implicate referitoare la: echipamentele, materialele si forța de muncă necesară pentru finalizarea planului; \n Evaluează procesele curente de producție și recomandă îmbunătățiri atunci când este cazul; \n Rezolvă eventualele probleme de producție care țin de aria sa de activitate și escaladează problemele nerezolvate către următorul nivel; \n Colaborează în permanenţă cu întreg departamentul de logistică și cu celelalte departamente suport ale companiei; \n Oferă sprijin în punerea în aplicare a conceptelor de logistică și de extindere a acestora; \n Coordonează lansările în fabricaţie conform comenzilor şi stabileşte priorităţiile de fabricaţie; \n Monitorizează stocurile şi ieşirea gamelor din producția de serie; \n Participă şi coordonează inventarele pentru gamele de care răspunde. \n Descrierea companiei \n JOYSONQUIN Automotive Systems Romania produce volane şi elemente ornamentale pentru bord, uşi şi consola centrală, bazându-se pe o tehnologie modernă şi pe diversitatea materialelor folosite: furnir nobil, piele, carbon şi material plastic. De peste 15 ani înfrumuseţăm autoturisme de lux precum Mercedes, Bentley, Audi, BMW, Porsche şi Volkswagen. \n Calitatea produselor şi încrederea pe care ne-o acorda clienţii noştri sunt rezultate ale profesionalismului angajaţilor noştri. \n Compania are la Ghimbav 1000 de angajati şi este în continuă dezvoltare.",
-   "prima_data": "2026-10-05T17:50:28+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "supply",
-   "nivel": "mediu",
-   "etichete": [],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": 2,
-     "t": "Salariu 4292–4747 lei net"
-    },
-    {
-     "p": 0,
-     "t": "Angajații dau firmei nota 3,1 din 5 (46 păreri pe UndeLucram)"
-    },
-    {
-     "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
-    }
-   ],
-   "scor": 58,
-   "verdict": "Merită verificat",
-   "exclus": null,
-   "firma_cheie": "joysonquin automotive systems",
-   "si_in": [],
-   "alte_surse": []
-  },
-  "bestjobs:52050811": {
-   "id": "bestjobs:52050811",
-   "sursa": "BestJobs",
-   "titlu": "Procurement Manager – Mexico (JOYSONQUIN)",
-   "firma": "JOYSONQUIN AUTOMOTIVE SYSTEMS",
-   "firma_confirmata": true,
-   "orase": [
-    "Brașov",
-    "Sibiu",
-    "București",
-    "Cluj-Napoca",
-    "Timișoara",
-    "San Luis Potosí, Roma Norte, Mexico City, Ciudad de México, Mexic"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://www.bestjobs.eu/ro/loc-de-munca/procurement-manager-mexico-joysonquin-2",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": null,
-   "expira": null,
-   "nivel_sursa": "",
-   "hibrid_sursa": false,
-   "limbi_sursa": [
-    "engleza",
-    "spaniola"
-   ],
-   "descriere": "We are looking for an experienced Procurement Manager who is open to an international career opportunity and relocation to our manufacturing plant in Mexico. This role is ideal for a strategic and results-driven professional eager to contribute to a dynamic international environment, optimize procurement operations, and support the continued growth of our organization. \n Qualifications & Experience \n Bachelor’s degree or higher in Engineering, Business Administration, Management, or a related field; \n Minimum 5 years of relevant professional experience in a similar role, preferably within the automotive manufacturing industry; \n Expertise in Strategic Procurement, Cost Management, Supply Chain and Risk Management; \n Strong negotiation and leadership skills; \n Project Management capabilities; \n Knowledge of VDA 6.3 and IATF 16949 standards; \n Proficiency in English, Spanish is an advantage. \n Skills & Competencies \n Excellent communication and assertiveness skills, combined with a structured, business-oriented, and solution-driven approach; \n Proven ability to work effectively in cross-functional teams; \n Strong intercultural competence and global mindset. \n Key Responsibilities: \n Works together with the demanding departments to find the best suppliers of goods/services that meet the company's business needs; \n Ensures the efficient and cost-effective procurement of goods and services, including developing and implementing global procurement strategies, managing supplier relationships, negotiating contracts, and reducing risks associated with global sourcing; \n Establishes and implements the strategy of relations with internal and external suppliers, locally and globally, through agreement with the Commodity Department; \n Negotiates and validates contracts and agreements, checks compliance with contractual clauses and maintains contact with suppliers, both locally and globally for raw materials and parts purchase; \n Develops yearly purchasing saving target with the global procurement organization; \n Is responsible for preparing and executing a comprehensive plan to achieve targets according to the agreed schedule; \n Is responsible for leading and developing high-potential purchasing team members within the organization, in collaboration with the functional leader; \n Coordinates supplier issue escalation and resolution processes during series production, together with AQE, following established responsibilities and procedures; \n Supports global commodity strategies by expanding and developing the supplier base in the US and Mexico.",
-   "prima_data": "2026-10-05T17:50:28+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "comercial",
-   "nivel": "conducere",
-   "etichete": [
-    "altă limbă"
-   ],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": -20,
-     "t": "Post de conducere (șef, manager, director)"
-    },
-    {
-     "p": -6,
-     "t": "Cere limba spaniolă"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    },
-    {
-     "p": 0,
-     "t": "Angajații dau firmei nota 3,1 din 5 (46 păreri pe UndeLucram)"
-    },
-    {
-     "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
-    }
-   ],
-   "scor": 30,
-   "verdict": "Slab",
-   "exclus": "post de conducere",
-   "firma_cheie": "joysonquin automotive systems",
    "si_in": [],
    "alte_surse": []
   },
@@ -855,7 +662,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -912,7 +719,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 65,
@@ -980,7 +787,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 65,
@@ -1050,7 +857,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 44,
@@ -1109,7 +916,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 50,
@@ -1169,7 +976,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 62,
@@ -1237,7 +1044,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 70,
@@ -1297,7 +1104,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 74,
@@ -1360,7 +1167,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 53,
@@ -1420,7 +1227,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -1482,7 +1289,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 57,
@@ -1546,7 +1353,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 41,
@@ -1606,7 +1413,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 71,
@@ -1671,7 +1478,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 67,
@@ -1738,7 +1545,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 50,
@@ -1801,7 +1608,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -1873,7 +1680,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 65,
@@ -1943,7 +1750,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 42,
@@ -2012,7 +1819,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -2081,7 +1888,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 42,
@@ -2149,7 +1956,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 65,
@@ -2209,7 +2016,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -2279,7 +2086,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 54,
@@ -2344,7 +2151,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -2404,7 +2211,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 68,
@@ -2466,7 +2273,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 66,
@@ -2530,7 +2337,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 67,
@@ -2599,7 +2406,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -2677,7 +2484,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 62,
@@ -2752,7 +2559,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -2812,7 +2619,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 54,
@@ -2891,7 +2698,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -2961,7 +2768,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -3015,7 +2822,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 56,
@@ -3083,7 +2890,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 63,
@@ -3152,7 +2959,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -3161,129 +2968,6 @@
    "firma_cheie": "intersnack",
    "si_in": [],
    "alte_surse": []
-  },
-  "bestjobs:52007010": {
-   "id": "bestjobs:52007010",
-   "sursa": "BestJobs",
-   "titlu": "Buyer",
-   "firma": "JOYSONQUIN AUTOMOTIVE SYSTEMS",
-   "firma_confirmata": true,
-   "orase": [
-    "Brașov",
-    "Ghimbav, jud. Brasov, str. DE 301 km 0+200, Brasov"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://www.bestjobs.eu/ro/loc-de-munca/senior-procurement-specialist-capex-2",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": null,
-   "expira": null,
-   "nivel_sursa": "Senior (5-10 ani)",
-   "hibrid_sursa": false,
-   "limbi_sursa": [
-    "romana",
-    "engleza"
-   ],
-   "descriere": "Requirements: \n Completed university studies in Economics or Engineering; \n Experience on a similar position, at least 3 years; \n Proficiency in English; \n Experience in identifying opportunities for cost reduction; \n Knowledge of negotiation techniques and procurement process (costs, quality); \n Market knowledge (about suppliers, products, prices); \n Proven ability to manage multiple assignments, priorities, and projects in a demanding environment; \n Ability to collaborate and work within a team environment; \n Critical thinking. \n Main responsibilities: \n Ensures the procurement process for CAPEX, equipment, machinery, technologies, and related services, in accordance with internal procedures, approved budgets and legal requirements, contributing to the cost optimization and the efficient implementation of investment projects; \n Explores the relevant market to identify innovative solutions and competitive suppliers; \n Identifies, evaluates, and recommends reliable suppliers of goods; \n Negotiates prices, delivery terms, contractual conditions and guarantees; \n Ensures smooth project coordination with headquarters in Germany; \n Manages complaints at the escalation level and reaches established savings targets; \n Prepares required documentation for tenders, including Cost Review Group reports, Price Evaluation Sheets, comparative analyses, and recommendations for management and reviews projects. \n About us \n JOYSONQUIN Automotive Systems Romania produces steering wheels and ornamental elements for the dashboard, doors and center console, based on a modern technology and the diversity of materials used: noble veneer, leather, carbon and plastic. For over 20 years we have been satisfying the needs of our clients, renowned car manufacturers, such as Mercedes, Bentley, Audi, BMW, Porsche and Volkswagen. The quality of the products and the trust that our customers give us are the result of the professionalism of our employees. The company has 1000 employees in Ghimbav, Romania and is constantly developing.",
-   "prima_data": "2026-10-05T17:50:28+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "comercial",
-   "nivel": "mediu",
-   "etichete": [],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": -3,
-     "t": "Cere minim 3 ani de experiență"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    },
-    {
-     "p": 0,
-     "t": "Angajații dau firmei nota 3,1 din 5 (46 păreri pe UndeLucram)"
-    },
-    {
-     "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
-    }
-   ],
-   "scor": 53,
-   "verdict": "Merită verificat",
-   "exclus": null,
-   "firma_cheie": "joysonquin automotive systems",
-   "si_in": [],
-   "alte_surse": []
-  },
-  "bestjobs:52017218": {
-   "id": "bestjobs:52017218",
-   "sursa": "BestJobs",
-   "titlu": "Buyer",
-   "firma": "JOYSONQUIN AUTOMOTIVE SYSTEMS",
-   "firma_confirmata": true,
-   "orase": [
-    "Brașov",
-    "Ghimbav, jud. Brasov, str. DE 301 km 0+200, Brasov"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://www.bestjobs.eu/ro/loc-de-munca/buyer-430",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": null,
-   "expira": null,
-   "nivel_sursa": "",
-   "hibrid_sursa": false,
-   "limbi_sursa": [
-    "engleza"
-   ],
-   "descriere": "Requirements: \n Completed university studies in Economics or Engineering; \n Experience on a similar position, at least 3 years; \n Proficiency in English; \n Experience in identifying opportunities for cost reduction; \n Knowledge of negotiation techniques and procurement process (costs, quality); \n Market knowledge (about suppliers, products, prices); \n Proven ability to manage multiple assignments, priorities, and projects in a demanding environment; \n Ability to collaborate and work within a team environment; \n Critical thinking. \n Main responsibilities: \n Ensures the procurement process for CAPEX, equipment, machinery, technologies, and related services, in accordance with internal procedures, approved budgets and legal requirements, contributing to the cost optimization and the efficient implementation of investment projects; \n Explores the relevant market to identify innovative solutions and competitive suppliers; \n Identifies, evaluates, and recommends reliable suppliers of goods; \n Negotiates prices, delivery terms, contractual conditions and guarantees; \n Ensures smooth project coordination with headquarters in Germany; \n Manages complaints at the escalation level and reaches established savings targets; \n Prepares required documentation for tenders, including Cost Review Group reports, Price Evaluation Sheets, comparative analyses, and recommendations for management and reviews projects. \n About us \n JOYSONQUIN Automotive Systems Romania produces steering wheels and ornamental elements for the dashboard, doors and center console, based on a modern technology and the diversity of materials used: noble veneer, leather, carbon and plastic. For over 20 years we have been satisfying the needs of our clients, renowned car manufacturers, such as Mercedes, Bentley, Audi, BMW, Porsche and Volkswagen. The quality of the products and the trust that our customers give us are the result of the professionalism of our employees. The company has 1000 employees in Ghimbav, Romania and is constantly developing.",
-   "prima_data": "2026-10-05T17:50:28+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "comercial",
-   "nivel": "mediu",
-   "etichete": [],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": -3,
-     "t": "Cere minim 3 ani de experiență"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    },
-    {
-     "p": 0,
-     "t": "Angajații dau firmei nota 3,1 din 5 (46 păreri pe UndeLucram)"
-    },
-    {
-     "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
-    }
-   ],
-   "scor": 53,
-   "verdict": "Merită verificat",
-   "exclus": null,
-   "firma_cheie": "joysonquin automotive systems"
   },
   "bestjobs:51927244": {
    "id": "bestjobs:51927244",
@@ -3353,7 +3037,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 55,
@@ -3427,7 +3111,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -3435,72 +3119,6 @@
    "exclus": null,
    "firma_cheie": "veo worldwide services",
    "si_in": [],
-   "alte_surse": []
-  },
-  "bestjobs:52043463": {
-   "id": "bestjobs:52043463",
-   "sursa": "BestJobs",
-   "titlu": "Specialist Achiziții Junior",
-   "firma": "JOYSONQUIN AUTOMOTIVE SYSTEMS",
-   "firma_confirmata": true,
-   "orase": [
-    "Brașov"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://www.bestjobs.eu/ro/loc-de-munca/specialist-achizitii-junior-25",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": null,
-   "expira": null,
-   "nivel_sursa": "",
-   "hibrid_sursa": false,
-   "limbi_sursa": [
-    "romana",
-    "engleza"
-   ],
-   "descriere": "Cerințe: \n •Absolvent studii medii /superioare; \n •Experiență de minimum 2 ani în industria automotive; \n •Cunoștințe de negociere; \n •Identificarea oportunităților de reducere a costurilor; \n •Cunoștințe privind procesul de achiziții (costuri, calitate); \n •Cunoștințe operare SAP; \n •Cunoștințe contabilitate primară; \n •Cunoștințe despre piață (furnizori, produse, prețuri); \n •Noțiuni de bază despre Lean; \n •Gestionarea relațiilor cu furnizorii; \n •Abilități de comunicare și prezentare; \n •Abilități de organizare și planificare; \n •Abilitați de rezolvare a problemelor; \n •Abilități de lucru în echipă; \n •Cunoștințe de limba engleză. \n Responsabilități: \n •Realizează analize de piață și evaluări comparative ale ofertelor, în vederea selectării celor mai avantajoase condiții comerciale; \n •Negociază termene, condiții contractuale și prețuri cu furnizorii, asigurând optimizarea costurilor și menținerea standardelor de calitate; \n •Coordonează proiecte și activități specifice domeniului achizițiilor în colaborare cu sediul central din Germania; \n •Identifică, evaluează și propune furnizori potențiali, contribuind la dezvoltarea și diversificarea bazei de aprovizionare; \n •Menține și dezvoltă relațiile de colaborare cu furnizorii existenți, asigurând un parteneriat stabil și performant; \n •Este responsabil de atingerea obiectivelor de saving; \n •Oferă suport și participă activ la derularea proiectelor interne și internaționale din aria de competență; \n •Asigură respectarea procedurilor și politicilor interne de achiziții, urmărind obținerea celui mai bun raport calitate-preț pentru companie; \n •Evaluează, selectează și recomandă furnizori de încredere pentru materialele și serviciile necesare activității companiei. \n JOYSONQUIN Automotive Systems Romania produce volane şi elemente ornamentale pentru bord, uşi şi consola centrală, bazându-se pe o tehnologie modernă şi pe diversitatea materialelor folosite: furnir nobil, piele, carbon şi material plastic. De peste 15 ani înfrumuseţăm autoturisme de lux precum Mercedes, Bentley, Audi, BMW, Porsche şi Volkswagen. \n Calitatea produselor şi încrederea pe care ne-o acorda clienţii noştri sunt rezultate ale profesionalismului angajaţilor noştri. Compania are la Ghimbav 1000 de angajati şi este în continuă dezvoltare.",
-   "prima_data": "2026-10-05T17:50:28+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "comercial",
-   "nivel": "junior",
-   "etichete": [
-    "junior"
-   ],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": 6,
-     "t": "Potrivit pentru junior (scris în titlu)"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    },
-    {
-     "p": 0,
-     "t": "Angajații dau firmei nota 3,1 din 5 (46 păreri pe UndeLucram)"
-    },
-    {
-     "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
-    }
-   ],
-   "scor": 62,
-   "verdict": "Merită verificat",
-   "exclus": null,
-   "firma_cheie": "joysonquin automotive systems",
-   "si_in": [
-    "Ghimbav, jud. Brasov, str. DE 301 km 0+200, Brasov"
-   ],
    "alte_surse": []
   },
   "bestjobs:52013742": {
@@ -3561,7 +3179,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 68,
@@ -3628,7 +3246,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 68,
@@ -3683,7 +3301,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 56,
@@ -3737,7 +3355,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 56,
@@ -3808,7 +3426,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -3882,7 +3500,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -3948,7 +3566,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 56,
@@ -4021,7 +3639,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 74,
@@ -4079,7 +3697,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 46,
@@ -4166,7 +3784,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 74,
@@ -4224,81 +3842,13 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 50,
    "verdict": "Merită verificat",
    "exclus": null,
    "firma_cheie": "nova pan",
-   "si_in": [],
-   "alte_surse": []
-  },
-  "bestjobs:52071411": {
-   "id": "bestjobs:52071411",
-   "sursa": "BestJobs",
-   "titlu": "Analist Financiar",
-   "firma": "EASY CREDIT  IFN",
-   "firma_confirmata": true,
-   "orase": [
-    "Brașov",
-    "București",
-    "Galați",
-    "Cluj-Napoca",
-    "Iași",
-    "Constanța"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://www.bestjobs.eu/ro/loc-de-munca/analist-financiar-391",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": null,
-   "expira": null,
-   "nivel_sursa": "",
-   "hibrid_sursa": false,
-   "limbi_sursa": [
-    "romana"
-   ],
-   "descriere": "Ești absolvent de facultate și pasionat de domeniul financiar? \n Vino alături de o echipa tânără si dedicata, care te va ajuta sa te dezvolți, iți va oferi sprijinul si siguranța necesara sa înveți ce înseamnă un Analist financiar! \n Cerințe: \n - Studii superioare finalizate; \n - Constituie avantaj experiență în domeniul financiar-bancar; \n - Cunoștințe pachet MS Office, Excel, Word, PowerPoint, Outlook; (nivel mediu); \n Principalele activităţi şi responsabilităţi: Analist Financiar Front Office \n - Promovarea produselor de credit destinate atât persoanelor fizice cât și persoanelor juridice, având ca scop sprijinirea procesului de vanzări; \n - Contactarea telefonică în vederea consilierii clienților și a potențialilor clienți având că scop vânzarea produselor societății; \n - Înaintează propunerile legate de aprobarea/refuzul produsului de creditare în vederea \n analizei și aprobării; \n - Întocmirea documentației necesare a dosarelor de credit în cazul în care clienții îndeplinesc condițiile de eligibilitate; \n - Asigurarea finalizării procesului de vânzare conform normelor și procedurilor interne; \n - Întocmirea rapoartelor cu privire la activitatea zilnică. \n Principalele activităţi şi responsabilităţi: Analist Financiar Back Office \n - Asigurarea serviciilor post vânzare clienților din portofoliu și menținerea unei relații cordiale cu aceștia; \n - Verificarea și monitorizarea în permanentă a încasărilor aferente contractelor de credit aflate în derulare, la scadențele stabilite pentru clienții agenției; \n - Contactarea telefonică în vederea consilierii clienților recomandând produsele adecvate; \n - Întocmirea documentației necesare a dosarelor de credit în cazul în care clienții îndeplinesc condițiile de eligibilitate; \n - Procesarea tranzacțiilor cu numerar către clienții societății PF și PJ; \n - Întocmirea, actualizarea și verificarea în permanență (zilnic/ lunar/ periodic) a diverselor rapoarte și situații privind activitatea agenției; \n - Întocmirea rapoartelor cu privire la activitatea zilnică. \n Beneficii: \n - Contract individual de muncă pe perioada nedeterminată; \n - Un mediu de lucru plăcut, dinamic, cu oportunități de dezvoltare profesională în domeniul financiar/ bancar; \n - Oportunitatea de a lucra într-o companie stabilă și cu potențial; \n - Spațiu pentru dezvoltare profesională;",
-   "prima_data": "2026-10-05T17:50:28+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "finante",
-   "nivel": "junior",
-   "etichete": [
-    "junior"
-   ],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": 6,
-     "t": "Potrivit pentru junior („absolvent de facultat”)"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    },
-    {
-     "p": 0,
-     "t": "Angajații dau firmei nota 3,5 din 5 (286 păreri pe UndeLucram)"
-    },
-    {
-     "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
-    }
-   ],
-   "scor": 62,
-   "verdict": "Merită verificat",
-   "exclus": null,
-   "firma_cheie": "easy credit ifn",
    "si_in": [],
    "alte_surse": []
   },
@@ -4363,7 +3913,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 54,
@@ -4424,7 +3974,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 57,
@@ -4488,7 +4038,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 30,
@@ -4558,7 +4108,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 39,
@@ -4618,7 +4168,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -4680,7 +4230,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 66,
@@ -4742,7 +4292,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 66,
@@ -4807,7 +4357,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 67,
@@ -4864,7 +4414,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -4922,7 +4472,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 46,
@@ -4982,7 +4532,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -5051,7 +4601,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 46,
@@ -5120,7 +4670,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 50,
@@ -5179,7 +4729,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -5240,7 +4790,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 62,
@@ -5302,7 +4852,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 62,
@@ -5375,7 +4925,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -5437,7 +4987,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 70,
@@ -5516,7 +5066,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 50,
@@ -5586,7 +5136,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -5669,7 +5219,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 44,
@@ -5748,7 +5298,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 52,
@@ -5805,7 +5355,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -5869,7 +5419,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 68,
@@ -5935,7 +5485,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 69,
@@ -5992,7 +5542,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -6051,7 +5601,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -6113,7 +5663,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -6176,7 +5726,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 52,
@@ -6240,7 +5790,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -6294,7 +5844,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -6373,7 +5923,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -6452,7 +6002,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -6520,7 +6070,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -6580,7 +6130,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -6652,7 +6202,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 63,
@@ -6710,7 +6260,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 53,
@@ -6789,7 +6339,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -6867,7 +6417,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 68,
@@ -6941,7 +6491,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -7024,7 +6574,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 44,
@@ -7082,7 +6632,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 53,
@@ -7153,7 +6703,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 58,
@@ -7226,7 +6776,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 74,
@@ -7302,7 +6852,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -7366,7 +6916,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 68,
@@ -7446,7 +6996,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 50,
@@ -7522,7 +7072,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -7581,7 +7131,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -7659,7 +7209,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 55,
@@ -7717,7 +7267,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 46,
@@ -7778,7 +7328,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 61,
@@ -7852,7 +7402,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -7928,7 +7478,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -8007,7 +7557,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -8091,7 +7641,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 70,
@@ -8170,7 +7720,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -8229,7 +7779,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 57,
@@ -8287,7 +7837,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (59 zile), poate e deja ocupat"
+     "t": "Anunț vechi (60 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -8315,11 +7865,11 @@
    "sal_min": 5000,
    "sal_max": 9000,
    "publicat": "2025-09-24T09:43:21+03:00",
-   "reimprospatat": "2026-11-27T11:59:23+02:00",
+   "reimprospatat": "2026-12-04T11:59:26+02:00",
    "expira": "2026-12-27T11:59:23+02:00",
    "descriere": "Program: Program flexibil\nCăutăm un Contabil Senior pentru Echipa Noastră! Cerințe:\n Monitorizarea și înregistrarea facturilor furnizorilor în programul de contabilitate, conform politicilor interne Asigurarea corectitudinii datelor primite și transmise, ce stau la baza înregistrărilor contabile Gestionarea fluxului documentelor Urmărirea fluxului facturilor prin E-Factura (transmitere/receptie) și corectarea erorilor Gestionarea fluxului de documente de la clienți și furnizori, incluzând recuperările Rapoarte și documentație Întocmirea de rapoarte lunare specifice activității companiei Verificări contabile Verificarea registrului de vânzări și cumpărări, corelarea acestora cu TVA-ul Pregătirea fișierelor pentru plăți (furnizori, taxe, diurne, deconturi) Arhivarea documentelor contabile (fizic și online) Închideri contabile Efectuarea operațiunilor specifice închiderii contabile lunare Întocmirea declarațiilor fiscale: D100, D300, D390, D394, D101, D112, D406 Întocmirea declarațiilor de TVA, impozite și bilanturi\n program ; full time ,part time ,colaborare .",
    "prima_data": "2026-10-05T17:50:28+00:00",
-   "ultima_data": "2026-12-01T12:00:58+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -9926,75 +9476,6 @@
    "si_in": [],
    "alte_surse": []
   },
-  "linkedin:4475542901": {
-   "id": "linkedin:4475542901",
-   "sursa": "LinkedIn",
-   "titlu": "Director Financiar",
-   "firma": "Prohuman Romania",
-   "firma_confirmata": true,
-   "orase": [
-    "Braşov"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://ro.linkedin.com/jobs/view/4475542901",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": "2026-10-05",
-   "expira": null,
-   "nivel_sursa": "Nivel mediu de experiență",
-   "descriere": "Nivel de vechime: Nivel mediu de experiență\nTip de angajare: Full-time\nSectoare de activitate: Servicii financiare\nDirector Financiar in Real Estate & Construcții \n Căutăm un Director Financiar cu experiență, care să asigure disciplina financiară a grupului și să fie partener de încredere al CEO-ului în luarea deciziilor strategice, având un rol activ în analiza financiară a proiectelor și în prioritizarea resurselor. Rolul este operațional și managerial, cu impact direct asupra cashflow-ului, bugetelor și profitabilității proiectelor. \n Locație: Brașov - poziția presupune relocare, nu sunt disponibile variante hybrid sau remote. \n Rolul tău: în calitate de Director Financiar, vei coordona și controla activitatea financiară a grupului, asigurând stabilitatea financiară, predictibilitatea cashflow-ului, controlul costurilor si suportul financiar necesar deciziilor de management. \n Responsabilități principale: \nCoordonezi și supraveghezi activitatea financiară a entităților din grup. \nElaborezi situațiile financiare (P&L, bilanț, cashflow) corect și la timp. \nElaborezi și urmărești bugetele de venituri și cheltuieli la nivel de companie și proiect. \nMonitorizezi execuția bugetară și analizezi abaterile. \nGestionezi cashflow-ul grupului și prioritatea plăților. \nParticipi la modelarea financiară a proiectelor și la analiza profitabilității acestora. \nSupraveghezi controlul costurilor și sistemul de aprobare a cheltuielilor. \nGestionezi relația cu băncile și instituțiile financiare. \nPregătești rapoarte financiare și analize pentru management. \nAsiguri respectarea obligațiilor fiscale și relația cu auditorii. \nDefinești și îmbunătățești procedurile financiare interne. \nCoordonezi activitatea echipei financiar-contabile. \n Profilul căutat: \nMinim 10 ani de experiență în domeniul financiar-contabil, din care cel puțin 5 ani experiență relevantă într-un rol financiar de coordonare (Director Financiar / Manager Financiar Senior). \nExperiența în domenii cu proiecte și cashflow complex (real estate, construcții, producție sau servicii similare) reprezintă un avantaj. \nCapacitate solidă de analiză financiară și control bugetar. \nAbordare practică, orientată spre soluții și disciplină financiară. \nAbilități de lucru cu managementul și de susținere a deciziilor de business. \nCunoașterea legislației financiar-contabile aplicabile în România. \n Beneficii: \nPachet salarial fix\nAsigurare medicala privata\nVizibilitate strategica si impact direct asupra businessului\nAutonomie si putere de decizie in aria financiara\nExpunere directa la management si la deciziile de business\nOportunitatea de a contribui la proiecte de dezvoltare si investitii\nPosibilitatea de a construi, optimiza si transforma procesele financiare",
-   "prima_data": "2026-10-05T18:00:33+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "finante",
-   "nivel": "conducere",
-   "etichete": [
-    "hibrid/remote",
-    "abonament medical",
-    "agenție"
-   ],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": -20,
-     "t": "Post de conducere (șef, manager, director)"
-    },
-    {
-     "p": 4,
-     "t": "Se poate lucra și de acasă (hibrid / remote) („hybrid”)"
-    },
-    {
-     "p": 4,
-     "t": "Abonament medical / asigurare de sănătate"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    },
-    {
-     "p": -6,
-     "t": "Agenție de recrutare, nu angajatorul direct"
-    },
-    {
-     "p": -4,
-     "t": "Anunț vechi (60 zile), poate e deja ocupat"
-    }
-   ],
-   "scor": 38,
-   "verdict": "Slab",
-   "exclus": "post de conducere",
-   "firma_cheie": "prohuman",
-   "si_in": [],
-   "alte_surse": []
-  },
   "linkedin:4469141780": {
    "id": "linkedin:4469141780",
    "sursa": "LinkedIn",
@@ -10238,7 +9719,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (57 zile), poate e deja ocupat"
+     "t": "Anunț vechi (58 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -10295,7 +9776,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (57 zile), poate e deja ocupat"
+     "t": "Anunț vechi (58 zile), poate e deja ocupat"
     }
    ],
    "scor": 66,
@@ -10436,7 +9917,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (56 zile), poate e deja ocupat"
+     "t": "Anunț vechi (57 zile), poate e deja ocupat"
     }
    ],
    "scor": 78,
@@ -10761,7 +10242,7 @@
    "expira": "2026-12-11T13:45:11+02:00",
    "descriere": "Angajez personal pentru birou, cunoscator de contabilitate primara, cunostinte in domeniul transportului international de marfa, pentru intocmirea documentele necesare desfasurarii activitatii, tinerea evidentelor, deconturi, intocmire contracte munca, ssm, etc. Solicitam persoane serioase care stiu intocmi o factura si sa lucreze cu documente..Asteptam cv dvs pe whatsapp la nr 07******78. Multumim.",
    "prima_data": "2026-10-10T07:10:07+00:00",
-   "ultima_data": "2026-12-01T12:00:58+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -10894,7 +10375,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (52 zile), poate e deja ocupat"
+     "t": "Anunț vechi (53 zile), poate e deja ocupat"
     }
    ],
    "scor": 53,
@@ -10960,7 +10441,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (52 zile), poate e deja ocupat"
+     "t": "Anunț vechi (53 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -11020,7 +10501,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (51 zile), poate e deja ocupat"
+     "t": "Anunț vechi (52 zile), poate e deja ocupat"
     }
    ],
    "scor": 48,
@@ -11069,7 +10550,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (51 zile), poate e deja ocupat"
+     "t": "Anunț vechi (52 zile), poate e deja ocupat"
     }
    ],
    "scor": 62,
@@ -11124,7 +10605,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (52 zile), poate e deja ocupat"
+     "t": "Anunț vechi (53 zile), poate e deja ocupat"
     }
    ],
    "scor": 64,
@@ -11505,7 +10986,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (49 zile), poate e deja ocupat"
+     "t": "Anunț vechi (50 zile), poate e deja ocupat"
     }
    ],
    "scor": 59,
@@ -11574,7 +11055,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (49 zile), poate e deja ocupat"
+     "t": "Anunț vechi (50 zile), poate e deja ocupat"
     }
    ],
    "scor": 60,
@@ -11636,7 +11117,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (49 zile), poate e deja ocupat"
+     "t": "Anunț vechi (50 zile), poate e deja ocupat"
     }
    ],
    "scor": 56,
@@ -11945,7 +11426,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (48 zile), poate e deja ocupat"
+     "t": "Anunț vechi (49 zile), poate e deja ocupat"
     }
    ],
    "scor": 59,
@@ -12019,7 +11500,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (48 zile), poate e deja ocupat"
+     "t": "Anunț vechi (49 zile), poate e deja ocupat"
     }
    ],
    "scor": 66,
@@ -12489,7 +11970,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (48 zile), poate e deja ocupat"
+     "t": "Anunț vechi (49 zile), poate e deja ocupat"
     }
    ],
    "scor": 36,
@@ -12547,7 +12028,7 @@
     },
     {
      "p": -4,
-     "t": "Anunț vechi (47 zile), poate e deja ocupat"
+     "t": "Anunț vechi (48 zile), poate e deja ocupat"
     }
    ],
    "scor": 46,
@@ -14381,7 +13862,7 @@
   "olx:300697567": {
    "id": "olx:300697567",
    "sursa": "OLX",
-   "titlu": "Economist / contabil BRASOV",
+   "titlu": "Angajam Economist / contabil BRASOV",
    "firma": "Duvenbeck Logistik",
    "firma_confirmata": true,
    "orase": [
@@ -14391,16 +13872,16 @@
    "zone": [
     "brasov"
    ],
-   "url": "https://www.olx.ro/oferta/loc-de-munca/economist-contabil-brasov-IDklHaL.html",
+   "url": "https://www.olx.ro/oferta/loc-de-munca/angajam-economist-contabil-brasov-IDklHaL.html",
    "salariu_text": "",
    "sal_min": null,
    "sal_max": null,
    "publicat": "2026-03-09T16:25:19+02:00",
-   "reimprospatat": "2026-12-01T10:38:48+02:00",
+   "reimprospatat": "2026-12-03T10:06:39+02:00",
    "expira": "2026-12-24T10:06:13+02:00",
    "descriere": "Program: Program normal\nCerințe: \n Studii superioare de specialitate – profil contabilitate\n Capcitate de analiză și sinteză, atenție la detalii \n Capacitate de prioritizare și respectare a termenelor limită \n Corectitudine, tenacitate, seriozitate\n Atitudine pozitivă, abilități de comunicare, orientare către lucrul în echipă\n Engleză nivel AVANSAT; germana- avantaj\n Utilizator avansat MS Office, precum și experiență utilizator aplicații tip SAP\n Asigură suport în toate aspectele fiscale la nivel de firma referitoare la taxe și impozite \n Monitorizeaza schimbărilor legislative si informeaza persoanle de decizie\n Propune măsuri pentru îmbunătățirea procedurilor și proceselor legate de taxe\n Verifică perioadic documentele purtătoare de taxe emise de către societate pentru a se asigura de corectitudinea acestora \n Parcticipa la analiza contabila si implementarea declaratie 406 SAF-T \n Asigură suport în timpul auditului și inspecțiilor fiscale\n Participă activ si permanent ca serviciile efectuate cu partenerii afiliati sa fie insotite de documentatie si contracte in vederea intocmirii dosarului prețurilor de transfer.\n fie trimițând un CV (pe WhatsApp) \n fie sunând la numărul de telefon \n fie trimițând un CV in contul OLX.",
    "prima_data": "2026-10-24T11:38:34+00:00",
-   "ultima_data": "2026-12-01T12:00:58+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -16635,63 +16116,6 @@
    "si_in": [],
    "alte_surse": []
   },
-  "linkedin:4485310630": {
-   "id": "linkedin:4485310630",
-   "sursa": "LinkedIn",
-   "titlu": "Production Planner",
-   "firma": "Schaeffler",
-   "firma_confirmata": true,
-   "orase": [
-    "Braşov"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://ro.linkedin.com/jobs/view/4485310630",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": "2026-10-30",
-   "expira": null,
-   "nivel_sursa": "Asociat",
-   "descriere": "Nivel de vechime: Asociat\nTip de angajare: Full-time\nSectoare de activitate: Industria prelucrătoare\nSchaeffler este o companie multinationala, dinamica, ce pune accent pe tehnologie, succesul sau fiind rezultatul spiritului antreprenorial si al traditiei indelungate de proprietate privata a capitalului societatii. Va suna interesant? Ca partener al tuturor marilor producatori de automobile, precum si ca jucator cheie in sectoarele aerospatial si industrial, Schaeffler va ofera numeroase oportunitati de dezvoltare.\n Responsabilitatile dumneavoastra cheie\nDesfasoara activitati specifice de planificare productie si achizitii, in vederea asigurarii resurselor necesare realizarii comenzilor de la clienti;\nIdentifica/ determina/ analizeaza necesarul de materie prima in baza cerintelor productiei si a conditiilor comerciale furnizate de catre departamentul de achizitii;\nEste responsabil de actualitatea datelor din comenzi si programarile de livrare (termene de livrare, confirmari, cantitati, desene, cerinte speciale, standarde, norme material);\nDeruleaza comenzile de productie din punct de vedere SAP (deschidere, eliberare, tiparire documente de fabricatie);\nReplanifica comenzile de productie in cazul intarzierilor de materie prima/ utilaje, respectiv a lipsei de capacitate din cauza defectiunii / lipsei de personal.\n Calificarile dumneavoastra\n+2 ani experienta pe o pozitie similara;\nCunostinte MS Office (Word, Excel) - nivel avansat; \nCunostinte SAP - nivel intermediar;\nCunostinte limba straina - limba engleza - nivel intermediar/ avansat\n Fiind o companie globală, cu angajați în întreaga lume, pentru noi este important să ne respectăm reciproc, să prețuim toate ideile și perspectivele. Apreciind diferențele dintre noi, inspirăm creativitatea și stimulăm inovația. În acest fel, generăm valoare sustenabilă pentru toate părțile interesate și pentru societate în ansamblul ei. Împreună, stabilim direcția în care se mișcă lumea.\nConstruim viitorul bazandu-ne pe inovatie, asteptandu-va cu proiecte atractive si oportunitati de dezvoltare remarcabile. Asteptam cu interes aplicatia dumneavoastra!\nwww.schaeffler.ro/carieră\n Datele dvs. de contact\n Schaeffler Romania S.R.L.\nDiana-Maria Berchiu\nCuvinte cheie: Experimentat; Profesionist; Norma intreaga; Perioada nedeterminata; Supply chain management;",
-   "prima_data": "2026-10-30T10:49:47+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "supply",
-   "nivel": "mediu",
-   "etichete": [
-    "firmă preferată"
-   ],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": -3,
-     "t": "Cere minim 2 ani de experiență"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    },
-    {
-     "p": 8,
-     "t": "Firmă din lista preferată (Schaeffler)"
-    },
-    {
-     "p": 4,
-     "t": "Angajații dau firmei nota 3,7 din 5 (1085 păreri pe UndeLucram)"
-    }
-   ],
-   "scor": 69,
-   "verdict": "Potrivit",
-   "exclus": null,
-   "firma_cheie": "schaeffler"
-  },
   "linkedin:4485310754": {
    "id": "linkedin:4485310754",
    "sursa": "LinkedIn",
@@ -16808,55 +16232,6 @@
    "verdict": "Merită verificat",
    "exclus": null,
    "firma_cheie": "terma",
-   "si_in": [],
-   "alte_surse": []
-  },
-  "linkedin:4484519439": {
-   "id": "linkedin:4484519439",
-   "sursa": "LinkedIn",
-   "titlu": "Financial Controller",
-   "firma": "Quantum Systems",
-   "firma_confirmata": true,
-   "orase": [
-    "Braşov"
-   ],
-   "zona": "brasov",
-   "zone": [
-    "brasov"
-   ],
-   "url": "https://ro.linkedin.com/jobs/view/4484519439",
-   "salariu_text": "",
-   "sal_min": null,
-   "sal_max": null,
-   "publicat": "2026-10-29",
-   "expira": null,
-   "nivel_sursa": "Nivel mediu de experiență",
-   "descriere": "Nivel de vechime: Nivel mediu de experiență\nTip de angajare: Full-time\nSectoare de activitate: Servicii financiare\nAs a Financial Controller, you will be a key part of our local Finance team supporting the local manufacturing of advanced drone systems in Romania. Together with our World-Class Team, you will play an empowering role in delivering systems for one of Romania's most significant defense procurement programs, with drone assembly taking place entirely in Romania under the European SAFE initiative. The Romanian production site will not only support local defense programs but will also contribute to fulfilling customer orders across Europe and support the delivery of mission-critical systems for Ukraine, reinforcing Quantum Systems' commitment to strengthening European security and defense capabilities.\nAs part of this strategic investment, Quantum Systems is rapidly expanding its presence in Romania and plans to hire up to 50 employees in 2026 and up to 150 employees in 2027 . The Brasov site will become a key manufacturing and operational hub within our European production network, creating exciting opportunities for professionals who want to contribute to cutting-edge defense and autonomous technology programs.\nhttps://startupcafe.ro/romania-achizitie-drone-startup-german-quantum-systems-safe-98623\nYou will be working closely with stakeholders from the Production, Quality, Engineering, Supply Chain, and Manufacturing Engineering teams to ensure the efficient assembly and production of Quantum Systems' UAV platforms. Your mission will be to assemble, test, and support the production of mission-critical systems while maintaining the highest standards of quality, safety, and operational excellence.\n What is your Day to Day Mission:\nManage management accounting for projects and service activities.\nPrepare budgets and forecasts across projects and products.\nMonitor actual costs, commitments, and budget balances.\nPerform budget vs. actual analysis and explain key variances.\nAllocate costs across projects and ensure their accurate accounting.\nPrepare regular management reports and financial analysis for business leaders\n What you bring to the team:\n3+ years of experience in financial controlling, management accounting, FP&A, or a related field\nExperience in budgeting, forecasting, and cost control across projects or business areas\nExperience in budget vs. actual analysis and management reporting\nUnderstanding of management accounting and cost allocation principles\nStrong Excel skills; experience with ERP systems and BI tools is a plus\n Why Quantum-Systems:\nWe believe in the power of combined efforts: straightforward tech expertise paired with a customer-centric focus.\nWe are industry pioneers who are ambitious, bold, and visionary. \nWe push limits, think outside the box, and strive for technological excellence to shape the future of aerial data.\nWe promise to be your runway for individual and professional growth.\n About us:\n Quantum Systems develops advanced autonomous systems for defense and security operations across multiple domains, powered by integrated software and AI.\nQuantum Systems is at the forefront of AI-powered aerial, ground, naval robotics, developing a family of smart systems that go far beyond traditional drones. Built on a foundation of in-house hardware, software and AI, our systems transform data into critical insights, empowering decision-making across security, defense and public safety, as well as for the commercial, industrial and GIS sectors. Our vertically integrated system with industry leading endurance, enable seamless interoperability and software interconnectivity. On-board AI powers multi-modality sensing, autonomous navigation, anti-jamming, swarm operations and more.\n Our commitment:\n We are an open-minded company that not only values diversity, but actively promotes it. Regardless of gender, age, ethnic origin, religion, sexual orientation or disability, we firmly believe that the diversit",
-   "prima_data": "2026-10-30T10:49:47+00:00",
-   "ultima_data": "2026-11-03T11:51:24+00:00",
-   "activ": false,
-   "sal_din_descriere": false,
-   "tip": "finante",
-   "nivel": "mediu",
-   "etichete": [],
-   "motive": [
-    {
-     "p": 10,
-     "t": "Zona: Brașov și împrejurimi"
-    },
-    {
-     "p": -3,
-     "t": "Cere minim 3 ani de experiență"
-    },
-    {
-     "p": 0,
-     "t": "Salariul nu e scris în anunț"
-    }
-   ],
-   "scor": 57,
-   "verdict": "Merită verificat",
-   "exclus": null,
-   "firma_cheie": "quantum systems",
    "si_in": [],
    "alte_surse": []
   },
@@ -17673,7 +17048,7 @@
    ],
    "descriere": "Job location: Bucharest, Brasov, Iasi, Timisoara | Hybrid | Schedule: 09:00 –18:00. \n Please note: \n For candidates located in other locations from Romania we can offer greater flexibility, including a remote working arrangement, subject to business and project needs.\n Role summary \n The Collections Analyst supports customers with overdue accounts while balancing customer needs, business objectives, and risk management requirements. The role focuses on reducing delinquency, maximizing recoveries, and maintaining a professional customer experience through structured collections activities and payment resolution strategies. \n Your mission \n Manage inbound and outbound collection activities for overdue accounts;\n Engage customers to understand payment circumstances and identify suitable solutions;\n Negotiate payment commitments, repayment plans, and collection arrangements;\n Monitor account portfolios and follow up on agreed actions;\n Maintain accurate case records and collection documentation;\n Escalate hardship, fraud, dispute, complaint, or legal cases as required;\n Collaborate with Customer Service, Risk, Compliance, and external partners;\n Support achievement of recovery, quality, and productivity targets;\n Ensure compliance with internal policies, regulatory requirements, and collection procedures. \n ︂︀​︁︀︂​︉︅​︁︈︀\nJob location: Bucharest, Brasov, Iasi, Timisoara | Hybrid | Schedule: 09:00 –18:00.Please note:For candidates located in other locations from Romania we...",
    "prima_data": "2026-11-04T12:01:36+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -18053,7 +17428,7 @@
    ],
    "descriere": "Căutăm un coleg organizat care să ni se alăture în rolul de Reprezentant Achiziții si să gestioneze relațiile cu furnizori din România și din afara țării.︂︀​︁︀︂​︁︀︃​︂︀︅\n Dacă… \n• ești o persoană foarte organizată și atentă la detalii\n• îți place să negociezi și să găsești soluții eficiente\n• comunici ușor și profesionist, inclusiv în limba engleză\n• ai experiență sau cunoștințe despre importuri si achizitii intracomunitare\n• te descurci foarte bine în Excel și lucrul pe calculator\n• îți dorești să înveți și să evoluezi constant\n…atunci este posibil ca acest rol să fie potrivit pentru tine.\n Ce căutăm la tine? \n• cunoștințe solide despre importuri și logistică internațională\n• nivel avansat de limba engleză (scris și vorbit)\n• abilități bune de negociere și comunicare\n• organizare foarte bună și atenție la detalii\n• experiență în roluri similare reprezintă un avantaj\n• cunoștințe bune de MS Office (Excel, Outlook)\n• domiciliu în Brașov sau disponibilitate de relocare\n• minim o recomandare de la un fost loc de muncă\n Ce vei face pe acest post? \n• vei gestiona relația cu furnizori și producători din țară și din afara țării\n• vei negocia condițiile comerciale și termenii contractuali\n• vei identifica noi furnizori și oportunități de aprovizionare\n• vei lansa și urmări comenzile către furnizori\n• vei organiza transportul mărfurilor către companie\n• vei gestiona formalitățile vamale și documentația necesară\n• vei contribui la optimizarea procesului de achiziții\nPractic, vei fi punctul central dintre companie și furnizori, cu impact direct în eficiența operațională.\n Ce iti oferim? \n• salariu atractiv + bonusuri de performanță\n• mediu de lucru stabil și profesionist\n• oportunități reale de dezvoltare și creștere în companie\n• acces la cursuri și bibliotecă de specialitate\n• laptop și telefon de serviciu\n• o echipă implicată și un mediu în care munca este apreciată\nDacă îți place ideea de a coordona relații internaționale și de a avea un rol cheie în funcționarea companiei, te invităm să aplici.\n TotalMed este o companie românească din Brașov, activă din 2008 în domeniul echipamentelor medicale. Lucrăm cu cabinete, clinici și spitale din toată țara, contribuind la modernizarea infrastructurii medicale prin echipamente, consultanță și suport tehnic.\nSuntem o companie stabilă, cu peste 17 ani de experiență și mii de cabinete și clinici echipate în România.\nEchipa noastră este formată din oameni serioși, organizați și implicați, care lucrează într-un mediu profesionist, dar relaxat, unde fiecare coleg are un rol real în dezvoltarea companiei.\nLa TotalMed nu ești doar un angajat într-o structură mare, ci parte dintr-o echipă în care munca bine făcută este apreciată, iar ideile sunt ascultate.\nDacă îți dorești:\nstabilitate profesională\nun mediu de lucru serios și organizat\nposibilitatea de a învăța lucruri noi\nsă faci parte dintr-o echipă care construiește pe termen lung\n...atunci s-ar putea să ne potrivim.\n Te invităm să descoperi oportunitățile din echipa TotalMed.\nCăutăm un coleg organizat care să ni se alăture în rolul de Reprezentant Achiziții si să gestioneze relațiile cu furnizori din România și din...",
    "prima_data": "2026-11-05T12:13:12+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "comercial",
@@ -18660,7 +18035,7 @@
    "expira": "2026-12-06T12:05:51+02:00",
    "descriere": "Program: Program normal\nResponsabilități:\n - emiterea facturilor lunare, pe beneficiari și obiective, și trimiterea lor în RO e-Factura;\n - descărcarea facturilor primite din SPV și verificarea lor față de comenzi și recepții;\n - Contabilizarea extraselor bancare\n - Ținerea în ordine a dosarului de resurse umane și întocmirea pontajului lunar\n - întocmirea registrului de casă, a chitanțelor și a dispozițiilor de plată și încasare;\n - întocmirea NIR-urilor pentru evidența echipamentelor\n - urmărirea încasărilor de la beneficiari și a plăților către furnizori;\n - verificarea deconturilor de cheltuieli ale angajaților;\n - sortarea și arhivarea documentelor.\n Profilul candidatului ideal este:\n - Persoană serioasă și organizată;\n - În căutarea unei cariere pe termen lung;\n - Cu toate că nu este nevoie de cunoștințe avansate de contabilitate, fiscalitate și resurse umane, sau de diplomă de expert contabil, experiența într-o poziție similară este obligatorie.\n Oferim:\n - contract de muncă pe perioadă nedeterminată\n - salariu „atractiv, negociabil” + bonuri de masă ;\n - program [luni–vineri, 8:30–17.00, la sediul firmei.\n Cum aplici: trimite CV-ul la adresa de mai jos sau sună la numarul de telefon indicat. Îi vom contacta doar pe candidații selectați pentru interviu.",
    "prima_data": "2026-11-07T11:59:25+00:00",
-   "ultima_data": "2026-12-01T12:00:58+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -18721,7 +18096,7 @@
    "descriere": "Program: Program normal\nDespre companie\n Suntem o companie activa in domeniul gestionarii si valorificarii deseurilor, precum si in sectorul constructiilor, aflata intr-un amplu proces de dezvoltare si consolidare pe piata.\n Cautam un coleg / o colega pentru preluarea activitatilor de contabilitate in cadrul societatii noastre.\n Program de lucru: Luni – Vineri, 08:00 – 16:00\n Mod de lucru: De la birou\n Responsabilitati\n Contabilitate:\n * Inregistrarea documentelor contabile primare (facturi, extrase bancare, chitante, bonuri fiscale, intocmire deconturi angajati, emitere facturi, etc);\n * Evidenta furnizorilor si clientilor, intocmire contracte colaborare, precum si efectuarea platilor si verificarea incasarilor zilnice;\n * Evidenta operatiunilor de casa si banca;\n * Verificarea si reconcilierea soldurilor contabile;\n * Intocmirea balantelor de verificare si verificarea inregistrarilor contabile;\n * Intocmirea si depunerea declaratiilor fiscale (D100, D112, D300, D390, D394, D406 – SAF-T, dupa caz);\n * Pregatirea documentatiei pentru inchiderea lunara si anuala;\n * Pregatirea documentatiei in relatia cu banca: leasinguri, bilete la ordin, inchidere/deschidere conturi bancare, etc. \n * Urmarirea obligatiilor fiscale si a termenelor de raportare.\n * Intocmire dosar pret de transfer intre societatile afiliate.\n Resurse umane – administrare personal, cap-coada:\n * Gestionarea intregului flux administrativ de personal, de la angajare pana la incetarea contractului individual de munca;\n * Intocmirea si gestionarea contractelor individuale de munca, actelor aditionale, deciziilor si documentelor de personal;\n * Operarea in REGES-ONLINE si transmiterea modificarilor in termenele legale;\n * Gestionarea dosarelor de personal si a evidentei concediilor de odihna, medicale si a absentelor;\n * Intocmirea pontajelor si centralizarea informatiilor necesare calculului salarial;\n * Gestionarea documentelor privind suspendarea si incetarea contractelor de munca.\n Cerinte\n * Experienta obligatorie in contabilitate financiara si resurse umane;\n * Cunostinte solide de legislatie contabila si fiscala;\n * Experienta in intocmirea si depunerea declaratiilor fiscale;\n * Cunoasterea programelor de contabilitate SAGA C si SAGA PS, precum si a platformelor ANAF / SPV – obligatoriu;\n * Experienta in utilizarea pachetului Microsoft Office (Excel, Word etc.);\n * Atentie la detalii, organizare si respectarea termenelor;\n * Capacitate de lucru independent.\n Constituie avantaj\n * Experienta in contabilitatea mai multor societati si PFA;\n * Cunostinte privind salarizarea si administrarea personalului;\n * Cunoasterea limbii engleze - optional\n Ce oferim\n * Mediu de lucru profesionist;\n * Stabilitate si colaborare pe termen lung;\n * Pachet salarial intre 6000 si 8000 lei net, in functie de experienta si bonuri de 45 lei pt fiecare zi lucrata;\n * Masina de serviciu si decontare transport;\n * Telefon si laptop de serviciu.\n Despre echipa noastra\n Punem accent pe oameni si pe spiritul de echipa, considerand ca succesul se construieste prin colaborare, implicare si sustinere reciproca.\n Suntem o echipa dinamica, prietenoasa si profesionista, in care colegii sunt mereu dispusi sa ofere sprijin, sa impartaseasca experienta si sa contribuie impreuna la atingerea obiectivelor comune.",
    "prima_data": "2026-11-07T11:59:25+00:00",
    "ultima_data": "2026-12-01T12:00:58+00:00",
-   "activ": true,
+   "activ": false,
    "sal_din_descriere": false,
    "tip": "finante",
    "nivel": "senior",
@@ -22348,7 +21723,7 @@
    "expira": "2026-12-11T11:50:40+02:00",
    "descriere": "Program: Program de lucru in ture\nCautam colegi responsabili, atenti la detalii si implicati, care contribuie activ la mentinerea standardelor de calitate ale produselor noastre.\n Rolul presupune identificarea si raportarea prompta a neconformitatilor pentru a asigura livrarea catre client a unor produse conforme cerintelor de calitate.\n Candidatul ideal: \n Studii minime: Minimum 10 clase absolvite;\n Scoala profesionala sau liceu tehnologic finalizat constituie avantaj;\n Experienta de min.1 an in controlul calitatii in industria automotive\n Disponibilitate pentru lucru in program de 3 schimburi.\n Competente si aptitudini: \n Atentie la detalii si capacitate buna de observare\n Auz bun si capacitatea de a identifica diferente de sunet in timpul verificarilor;\n Capacitate de concentrare, responsabilitate si seriozitate;\n Abilitati de comunicare si lucru in echipa\n Sarcini principale: \n Verifica vizual produsele conform instructiunilor de lucru si standardelor de calitate\n Efectueaza teste acustice specifice produselor\n Identifica si raporteaza defectele si neconformitatile constatate\n Completeaza documentele si inregistrarile de calitate specifice\n Contribuie la prevenirea livrarii produselor neconforme catre client.",
    "prima_data": "2026-11-12T18:58:02+00:00",
-   "ultima_data": "2026-12-01T12:00:58+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "audit",
@@ -25147,11 +24522,11 @@
    "sal_min": 4000,
    "sal_max": 6000,
    "publicat": "2026-11-25T15:28:52+02:00",
-   "reimprospatat": "2026-11-29T15:35:15+02:00",
+   "reimprospatat": "2026-12-02T15:35:15+02:00",
    "expira": "2026-12-25T15:35:10+02:00",
    "descriere": "Program: Program normal\nCăutăm un(o) coleg(a) care își dorește să crească în domeniul financiar-contabil și care apreciază un mediu de lucru stabil, logic și fără agitație inutilă.\n Ne-ar plăcea să ne intalnim si sa ne cunoastem dacă: \n · Ai cunoștințe de contabilitate și legislație fiscal-contabilă\n · Interpretezi logic notele contabile si te descurci sa lucrezi cu ele\n · Îți place să lucrezi ordonat și să ții lucrurile sub control fără să lași deadline-urile să te afecteze\n · Ai lucrat cu SAGA Software (sau ești dispus(ă) să înveți)\n · Ești deschis(ă) la digitalizare, automatizare și moduri de lucru mai eficiente\n · Te atrage ideea de echipă în care comunicarea și sprijinul sunt normale, nu excepții\n · Ai o atitudine calmă, echilibrată și orientată spre învățare si dezvoltare\n Ce vei face la noi: \n · Înregistrări contabile zilnice în SAGA Software\n · Pregătirea și verificarea documentelor\n · Sprijin în realizarea declarațiilor fiscale si verificarea preliminara a balantei contabile \n · Lucru cu proceduri clare și logice\n · Implicare treptată în procese de digitalizare și optimizare\n · Dezvoltare profesionala continua prin cursuri de specialitate, dezbateri interne si acces la platforme profesionale dedicate\n Ce oferim: \n · Un ritm de lucru stabil, fără presiuni inutile\n · Un mediu în care ești încurajat(ă) să înveți, să pui întrebări și să evoluezi\n · Proces intern organizat, bazat pe claritate, nu pe haos\n · Digitalizare reală, care îți face munca mai ușoară\n · O echipă prietenoasă, cu așteptări realiste\n · Oportunitatea de a crește profesional într-un cabinet cu standarde înalte",
    "prima_data": "2026-12-01T12:00:58+00:00",
-   "ultima_data": "2026-12-01T12:00:58+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -25198,11 +24573,11 @@
    "sal_min": 5000,
    "sal_max": 6500,
    "publicat": "2026-11-26T15:48:27+02:00",
-   "reimprospatat": "2026-11-30T21:47:42+02:00",
+   "reimprospatat": "2026-12-04T14:10:41+02:00",
    "expira": "2026-12-26T15:48:27+02:00",
    "descriere": "Program: Program normal\nÎți place să transformi comenzile în livrări de succes? \n Ești omul care ține lucrurile sub control de la comandă până la livrare? \n Alătură-te echipei noastre în rolul de Responsabil logistică – comenzi piese de schimb! \n Cerinte \n Studii superioare tehnice (Inginerie Mecanică, Tehnologică, Economică sau Management Industrial)\n Experiență într-un rol tehnic, logistic sau de coordonare operațională\n Cunoștințe de interpretare a desenelor tehnice și a documentației mecanice/electrice\n Abilități de utilizare PC și sisteme informatice\n Capacitate de planificare, organizare și coordonare a activităților\n Atenție la detalii, orientare spre rezultate și bune abilități de comunicare și rezolvare a problemelor\n Atribuții \n Preia solicitările de piese de schimb venite de la clienți și de la echipa de suport tehnic\n Plasează comenzile de piese către logistică, producția internă și achiziții și le urmărește până la livrare\n Organizează transportul pieselor către clienții din Uniunea Europeană și din afara acesteia\n Întocmește și verifică documentele de transport și documentele vamale\n Gestionează stocul de piese de schimb și stabilește nivelurile minime pentru piesele critice\n Ține evidența comenzilor, livrărilor și costurilor în sistemul ERP\n Raportează lunar indicatorii principali de performanță ai activității\n Propune soluții pentru reducerea timpului de livrare și a costurilor logistice\n Transmite Departamentului Financiar, la timp și complet, informațiile necesare pentru procesarea comenzilor și emiterea facturilor\n Beneficii \n Salariu competitiv\n Tichete de masă în valoare de 40 lei/zi lucrată\n Primă de Paște/Crăciun\n Bonus aniversar\n Posibilitatea de a lucra într-o fabrică modernă, dotată cu utilaje de ultimă generație\n Un mediu de lucru dinamic într-o companie stabilă, cu o evoluție continuă și planuri ambițioase de dezvoltare\n Posibilități de avansare și dezvoltare continuă\n O echipă implicată și orientată spre performanță\n Oferim instruire la locul de muncă, echipament individual de protecție și de lucru \n Locație: Brașov, str. Panselelor, nr. 9 (incinta Parcului Industrial Roman)\n Dacă ești o persoană atentă la detalii, orientată către calitate și dorești să faci parte dintr-o echipă dinamică, te încurajăm să aplici pentru acest rol.\n Dacă profilul tău se potrivește rolului, te vom contacta pentru a stabili următorii pași în procesul de recrutare. Apreciem și mulțumim tuturor aplicanților, însă doar candidații care îndeplinesc cerințele specificate în anunț, vor fi contactați.\n Mult succes!",
    "prima_data": "2026-12-01T12:00:58+00:00",
-   "ultima_data": "2026-12-01T12:00:58+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "supply",
@@ -25258,7 +24633,7 @@
    "expira": "2026-12-28T10:55:47+02:00",
    "descriere": "Program: Program normal\nResponsabilatatile postului \n • Ţine evidenţa contabilă la nivelul societati in conformitate cu prevederile legale si normele specifice ale CNCIR(balante,declaratii,inchideri de luna,salarii) introduce:Nir,monetare, acte de casa ,banca ,\n . evidenta furnizori,evidente solduri (furnizori si clienti)\n • Primeste documentele justificative pentru toate operaţiunile patrimoniale şi asigură prelucrarea acestora în vederea înregistrării în evidenţă contabilă;inregistrarea documentelor primare in programul de contabilitate(NIR,avize), emiterea facturilor in sistem RO.E-factura ,intocmirea si veridficarea registrului de casa,extrase de cont.\n . Suport operational in perioada de concedii la sediile secundare(gestiune/operare/facturare)\n • Respecta circuitul documentelor de decontare cu banca, casa şi a celorlalte documente justificative;colaborare stransa cu contabilul senior.\n • Respectă prevederile legale privind gestionarea patrimoniului;\n • Asigură prelucrarea documentelor pentru mişcarea mijloacelor fixe şi a obiectelor de inventar şi pentru consumul materialelor;\n Cerinte \n . Experienta relevanta in contabilitate,(primara , gestiune,facturare)\n . Studiile superioare (preferabil in domeniul economic) reprezinta un avantaj major(cursuri/ experienta)\n . Cunostinte solide de operarePC si experienta in programe de contabilitate(HAMOR,BORG,MATIX)familiarizare cu SPV si E-Factura)\n .capacitate rapida de asimilarea informatiilor si dorinta reala de a invatafluxurile complecte ale firmei,rigurozitate,atentie la detalii si responsabilitate.\n Ce va oferim \n .Pachet salarial motivant,care va creste direct proportional cu evolutia ta.\n .Tichete de masa si alte beneficii extrasalariale\n .program de lucru stabil,mediu de lucru dinamic",
    "prima_data": "2026-12-01T12:00:58+00:00",
-   "ultima_data": "2026-12-01T12:00:58+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -25600,7 +24975,7 @@
    "limbi_sursa": [],
    "descriere": "About the Role \n Our client, a well-established international manufacturing company, is looking for an experienced and business-oriented Finance Manager to lead the finance function of its manufacturing entity in Brașov, Romania.\n This is a key management position, offering the opportunity to contribute directly to the company's financial performance, operational efficiency and strategic development within an international business environment.\n Reporting directly to the Group CFO, with a dotted-line relationship to the local General Manager, the Finance Manager will oversee all financial activities, ensuring strong financial governance, statutory compliance, effective cost control and reliable business insights.\n Key Responsibilities \n Financial Management & Reporting \n Lead the company's finance and accounting function, ensuring accurate and timely financial reporting.\n Coordinate monthly, quarterly and annual financial closing processes.\n Manage budgeting, forecasting, financial planning and variance analysis.\n Ensure compliance with Romanian accounting standards, tax legislation and statutory reporting requirements.\n Manufacturing Finance & Business Controlling \n Oversee plant controlling, product costing, inventory valuation and profitability analysis.\n Monitor production costs, overheads, material consumption, scrap and operational efficiency.\n Identify cost optimization opportunities and support continuous improvement initiatives.\n Partner with Operations, Procurement, Supply Chain and other departments on financial and commercial decisions.\n Evaluate capital investments and business cases.\n Treasury, Tax & Risk Management \n Manage cash flow, liquidity, banking relationships and working capital.\n Oversee tax compliance, VAT, transfer pricing and statutory audits.\n Maintain effective internal controls and risk management procedures.\n Coordinate insurance, legal and corporate compliance matters.\n Leadership & Business Partnership \n Act as the main financial business partner to the local General Manager.\n Ensure effective communication and reporting to Group Finance.\n Lead and develop the local finance team.\n Drive financial discipline, process improvements and automation.\n Oversee local IT infrastructure and ERP activities in coordination with Group IT.\n What We Are Looking For \n University degree in Finance, Accounting or a related field.\n 8–10 years of progressive finance experience, preferably in manufacturing.\n Proven experience managing the finance function of a standalone legal entity.\n Strong knowledge of Romanian accounting standards and taxation; IFRS knowledge is an advantage.\n Solid background in financial controlling, budgeting, forecasting and cost management.\n Experience in an international organization with matrix reporting structures.\n Good knowledge of ERP systems (SAP, Oracle, Microsoft Dynamics 365 or similar).\n Advanced Microsoft Excel skills; Power BI knowledge is an advantage.\n Fluent Romanian and strong business English.\n Key Competencies \n Strong leadership and decision-making capabilities.\n Excellent analytical and problem-solving skills.\n Business-oriented mindset and hands-on approach.\n High integrity, accountability and attention to detail.\n Excellent communication and stakeholder management skills.\n Ability to work independently in a multicultural environment.\n Continuous improvement and results-oriented mindset.\n What We Offer \n A key leadership position within an international manufacturing group.\n Direct involvement in strategic and operational business decisions.\n The opportunity to shape and develop the local finance function.\n A professional, multicultural working environment.\n Opportunities for professional development and career growth.\n Interested in This Opportunity? \n If you are an experienced finance professional with a strong manufacturing background and the ability to drive financial and operational performance, we would be pleased to hear from you.\n Apply now to explore this con",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -25653,7 +25028,7 @@
    ],
    "descriere": "Plannerul va gestiona planificarea producției de asamblare electronică și cablaje, asigurându-se că livrările sunt la timp, iar materialele sunt disponibile pentru producție.\n Cerințe: \nStudii superioare (preferabil în inginerie sau domenii tehnice);\nExperiență de 2-3 ani în planificarea producției, preferabil în domeniul electronicii;\nCunoștințe operare ERP, Microsoft Office, Outlook;\nAbilități bune de organizare și comunicare;\nLimba engleză - nivel B2.\n Responsabilități: \nPlanificarea producției: Crearea și actualizarea programului de producție zilnic/săptămânal;\nGestionarea materialelor: Colaborarea cu aprovizionarea pentru a asigura disponibilitatea componentelor;\nMonitorizarea producției: Urmărirea progresului producției și ajustarea planului dacă este necesar;\nColaborare: Lucru strâns cu echipele de producție și control al calității;\nRaportare: Urmărirea și raportarea performanței producției.\n Beneficii: \nSalariu competitiv;\nPosibilități de dezvoltare profesională;\nTichete de masă și asigurare medicală.\n Înființată în 1998, Elmet International este o companie cu prezență globală în industria de apărare, activând în domeniile sistemelor aerospațiale, terestre și navale.\n Elmet International este specializată în producția de echipamente pentru industriile high-tech, aeronautică și de telecomunicații. Cu peste 500 de angajați specializați în inginerie, mecanică, electronică, cercetare și dezvoltare, susținuți de cele mai moderne echipamente și tehnologii din domeniu, compania oferă oportunități reale de dezvoltare profesională pentru toți cei care doresc să își construiască o carieră solidă.\n ︂︀​︁︇︁​︃​︁︃︈\nPlannerul va gestiona planificarea producției de asamblare electronică și cablaje, asigurându-se că livrările sunt la timp, iar materialele sunt...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "supply",
@@ -25716,7 +25091,7 @@
    ],
    "descriere": "Responsabilități principale: \n Identificarea si selectia furnizorilor de materii prime si servicii; \n Analiza si negocierea ofertelor comerciale; \n Gestionarea comenzilor de achizitie conform MRP; \n Monitorizarea livrarilor si actualizarea datelor in sistem (ETR); \n Mentinerea relatiei cu furnizorii si evaluarea performantei acestora; \n Gestionarea reclamatiilor, retururilor si neconformitatilor; \n Intocmirea rapoartelor si analizelor de achizitii; \n Gestionarea situatiilor urgente si a intarzierilor de livrare; \n Colaborarea cu managementul si departamentele interne pentru optimizarea procesului de achizitii; \n Identificarea si implementarea imbunatatirilor in sistemul ERP Priority. \n 🎯 Ce căutăm: \n Minim 3 ani experienta in achizitii (electronica - avantaj); \n Cunostinte ERP (Priority - avantaj); \n Microsoft Office; \n Limba engleza - nivel bun; \n Abilitati de comunicare, organizare si planificare. \n 🎁 Oferim: \n Pachet salarial competitiv, discutat la interviu \n Tichete de masă şi abonament la Medlife \n Oportunități de dezvoltare profesională \n Transport decontat. \n CV-urile se pot depune pe WhatsApp: \n 0791 338 352 \n 0723 645 845 \n recrutare@rh-tech.ro \n ︂︀​︁︇︁​︃​︁︃︈\nResponsabilități principale:Identificarea si selectia furnizorilor de materii prime si servicii;Analiza si negocierea ofertelor comerciale;Gestionarea...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "comercial",
@@ -25784,7 +25159,7 @@
    ],
    "descriere": "Descriere ANGAJĂM SPECIALIST ACHIZIȚII specializat in tehnologii electronice\n Căutăm un Specialist Achiziții organizat, analitic și cu abilități bune de negociere!\n RESPONSABILITĂȚI \n Identificarea, evaluarea și selectarea furnizorilor locali și internaționali;\n Solicitarea, analiza și compararea ofertelor comerciale;\n Negocierea prețurilor, termenelor de livrare și condițiilor de plată;\n Gestionarea comenzilor de achiziție și monitorizarea livrărilor;\n Menținerea și dezvoltarea relațiilor cu furnizorii;\n Identificarea oportunităților de reducere a costurilor și optimizare a aprovizionării;\n Monitorizarea performanței furnizorilor și gestionarea riscurilor de aprovizionare;\n Pregătirea rapoartelor și analizelor comparative privind ofertele și costurile.\n CERINȚE \n Studii superioare finalizate, preferabil economice sau tehnice;\n Minimum 3 ani de experiență în achiziții;\n Experiență în negocierea condițiilor comerciale și gestionarea relațiilor cu furnizorii;\n Cunoștințe bune de MS Excel;\n Experiență în utilizarea unui sistem ERP; cunoașterea Priority constituie un avantaj;\n Cunoștințe de limba engleză la nivel mediu-avansat;\n Abilități de analiză, organizare, comunicare și negociere;\n Inițiativă, responsabilitate și orientare spre rezultate.\n CONSTITUIE AVANTAJ \n Experiența în achiziția de componente electronice;\n Familiaritatea cu distribuitorii de componente electronice;\n Cunoștințe despre BOM, MPN, Lead Time, MOQ, EOL și surse alternative de aprovizionare;\n CE OFERIM \n Program intr-un singur schimb\n Salariu negociabil in functie de experienta\n Bonuri de masa de 600 lei\n Un rol activ în gestionarea și îmbunătățirea proceselor de achiziție;\n Oportunitatea de a colabora cu furnizori locali și internaționali;\n Posibilități de dezvoltare profesională și perfecționare a abilităților de negociere și analiză.\n ︂︀​︁︇︁​︃​︁︃︈\nDescriereANGAJĂM SPECIALIST ACHIZIȚII specializat in tehnologii electroniceCăutăm un Specialist Achiziții organizat, analitic și cu abilități bune...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "comercial",
@@ -25852,7 +25227,7 @@
    ],
    "descriere": "🎯 Cine ești tu \n Vorbești fluent una din limbile italiană, spaniolă, germană si engleză la nivel intermediar ( minim B2).\n Ești curios, organizat și ai o mentalitate comercială .\n Îți place să lucrezi într-un mediu dinamic și să construiești relații cu ușurință.\n Acesta este un rol dinamic, ideal pentru candidați cu 1–2 ani experiență în vânzări, achiziții sau roluri comerciale. \n 💼 Ce face un International Category Buyer \nRolul tău este esențial pentru operațiunile noastre comerciale — tu ești cel care transformă informația în oportunitate.\n Contactezi furnizori potențiali și existenți pentru a explora oportunități de colaborare și menții follow-up-uri regulate.\n Pregătești dosare de achiziție cu toate detaliile necesare pentru evaluarea produselor și le prezinți echipelor de produs/marketing.\n Negociezi condițiile de achiziție cu furnizorii (preț, cantitate, plată, transport) în conformitate cu ghidurile interne.\n Participi la târguri comerciale, conferințe și vizite la furnizori pentru a promova conceptul de lichidare a stocurilor și pentru a extinde rețeaua de furnizori.\n Construiești și menții relații solide atât cu furnizorii, cât și cu echipele interne (marketing, financiar, logistică).\n🎁 Ce îți oferim \n 💶 Salariu de bază\n💶 Bonus lunar net în funcție de performanță: între 700 – 2500 EUR \n📦 Pachet flexibil de beneficii: tichete de masă, asigurare medicală privată, decont combustibil, vouchere de vacanță și multe altele\n🎓 Training intensiv & coaching alături de echipa DARE Academy \n🏆 Programe de recunoaștere și recompensare , plus bonusuri acordate pe loc\n✈ Călătorii internaționale în Franța și participare la târguri comerciale globale și întâlniri cu furnizori \n📈 Plan clar de carieră și oportunități reale de creștere , inclusiv roluri precum:\n Team Manager\n Coach\n Business Unit Developer\n Misiuni internaționale (peste 170 de roluri diferite în VEO)\n 🧠 Programe continue de dezvoltare , cursuri de limbi străine și acces la inițiative strategice internaționale și tendințe globale de business\n🌍 Mediu de lucru multicultural , cu echipe din 9 țări și proiecte globale\n📩 Aplică acum și transformă-ți ambiția într-o carieră internațională , unde dezvoltarea ta este misiunea noastră.\n VEO Worldwide Services este o companie internațională specializată în valorificarea stocurilor, cu 20 de ani de experiență, parte din Universul NOZ – liderul european în destocare, cu o cifră de afaceri anuală de peste 1 miliard de euro.\nSuntem o echipă de peste 1.000 de colegi în 9 țări, colaborând cu parteneri din 35 de piețe din Europa și Africa de Nord.\n 📦 Misiunea noastră : ajutăm companiile să valorifice surplusul de stocuri, contribuind la o economie globală mai sustenabilă — în timp ce construim cariere cu adevărat relevante.\n ︂︀​︁︇︁​︃​︁︃︈\n🎯 Cine ești tuVorbești fluent una din limbile italiană, spaniolă, germană si engleză la nivel intermediar ( minim B2).Ești curios, organizat și...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "comercial",
@@ -25924,7 +25299,7 @@
    "limbi_sursa": [],
    "descriere": "🔧 Responsabilități principale: \n Monitorizarea si analiza costurilor operationale si de productie cu identificarea oportunitatilor de optimizare si reducere a acestora; \n Pregatirea si actualizarea periodica a rapoartelor financiare privind costurile si bugetele; \n Participarea la elaborarea si alocarea bugetului anual, urmarind respectarea acestuia; \n Analizarea diferentelor dintre costurile reale si cele bugetate si formularea recomandarilor de optimizare; \n Colaborarea cu departamentele operationale pentru imbunatatirea proceselor si utilizarea eficienta a resurselor; \n Asigurarea respectarii standardelor si procedurilor interne de control financiar; \n Elaborarea rapoartelor periodice pentru management, incluzand analize financiare si monitorizarea indicatorilor KPI; \n Construirea si monitorizarea bugetului anual pentu vanzari, productie, achizitii, personal, mentenanta, administratie si gestiune financiara; \n Elaborarea si actualizarea previziunilor financiare lunare pentru sustinerea obiectivelor de business. \n 🎯 Ce căutăm: \n Studii superioare in domeniul economic, financiar sau contabil; \n Experienta de minimum 2 ani intr-un rol similar, preferabil intr-o companie de productie din industria electronica; \n Cunostinte solide de analiza financiara, bugetare si control al costurilor; \n Abilitati avansate de utilizare a MS Excel; \n Cunostinte de operare a sistemelor ERP; experienta cu Priority constituie un avantaj; \n Capacitate analitica si atentie deosebita la detalii; \n Abilitati eficiente de comunicare si colaborare; \n Spirit organizatoric, initiativa si orientare spre rezultate. \n 🎁 Oferim: \n Pachet salarial competitiv, discutat la interviu \n Tichete de masă şi abonament la Medlife \n Oportunități de dezvoltare profesională \n Transport decontat \n CV-urile se pot depune pe WhatsApp: \n 0791 338 352 \n 0723 645 845 \n recrutare@rh-tech.ro \n ︂︀​︁︇︁​︃​︁︃︈\n🔧 Responsabilități principale:Monitorizarea si analiza costurilor operationale si de productie cu identificarea oportunitatilor de optimizare si...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -25987,7 +25362,7 @@
    ],
    "descriere": "DESCRIEREA POSTULUI\n 1. Studii și pregătire profesională\n Studii superioare finalizate în domeniul economic sau al ingineriei economice (Finanțe, Contabilitate, Managementul Producției, Inginerie Economică).\n Cursuri de specializare în cost control, bugetare sau analiză financiară – constituie avantaj.\n Certificări profesionale (CECCAR, CIMA, ACCA) – constituie avantaj.\n 2. Experiență profesională\n Minimum 5 ani de experiență într-o poziție similară, preferabil într-o companie de producție electronică sau dintr-un domeniu similar.\n Experiență în:\n Elaborarea bugetelor anuale și realizarea previziunilor financiare (forecast).\n Calculul costurilor de producție directe și indirecte.\n Analiza abaterilor de la buget și a diferențelor dintre costurile estimate și cele reale.\n Monitorizarea costurilor pe proiecte și centre de profit.\n Utilizarea sistemelor ERP.\n 3. Competențe și abilități\n Abilități analitice avansate și atenție la detalii.\n Competențe solide de planificare, organizare, coordonare și control.\n Cunoștințe avansate de Microsoft Excel (tabele pivot, formule complexe; VBA – constituie avantaj).\n Abilități de prezentare și comunicare clară a rezultatelor financiare.\n Capacitate de învățare rapidă a proceselor tehnice de producție.\n Autonomie, responsabilitate și inițiativă.\n Cunoștințe de limba engleză la nivel mediu-avansat.\n 4. Responsabilități principale\n Colectarea, analiza și interpretarea datelor financiare relevante pentru procesele de producție.\n Elaborarea rapoartelor periodice privind costurile de producție, rentabilitatea și abaterile față de buget.\n Participarea la stabilirea prețurilor de producție și analiza variațiilor față de estimările inițiale.\n Monitorizarea și optimizarea costurilor pe centre de cost și centre de profit.\n Oferirea de suport financiar altor departamente în procesul de luare a deciziilor economice.\n Propunerea și implementarea măsurilor de reducere a costurilor și de creștere a eficienței.\n Colaborarea cu managerii din producție, achiziții, planificare și logistică pentru validarea costurilor și identificarea oportunităților de economisire.\n Participarea activă la procesele de audit intern și extern.\n Asigurarea acurateței și conformității rapoartelor financiare cu politicile interne și reglementările legale.\n ︂︀​︁︇︁​︃​︁︃︈\nDESCRIEREA POSTULUI1. Studii și pregătire profesionalăStudii superioare finalizate în domeniul economic sau al ingineriei economice (Finanțe,...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -26047,7 +25422,7 @@
    ],
    "descriere": "DESCRIEREA POSTULUI\n 1. Studii și pregătire profesională\n Studii superioare finalizate în domeniul economic sau al ingineriei economice (Finanțe, Contabilitate, Managementul Producției, Inginerie Economică).\n Cursuri de specializare în cost control, bugetare sau analiză financiară – constituie avantaj.\n Certificări profesionale (CECCAR, CIMA, ACCA) – constituie avantaj.\n 2. Experiență profesională\n Minimum 5 ani de experiență într-o poziție similară, preferabil într-o companie de producție electronică sau dintr-un domeniu similar.\n Experiență în:\n Elaborarea bugetelor anuale și realizarea previziunilor financiare (forecast).\n Calculul costurilor de producție directe și indirecte.\n Analiza abaterilor de la buget și a diferențelor dintre costurile estimate și cele reale.\n Monitorizarea costurilor pe proiecte și centre de profit.\n Utilizarea sistemelor ERP.\n 3. Competențe și abilități\n Abilități analitice avansate și atenție la detalii.\n Competențe solide de planificare, organizare, coordonare și control.\n Cunoștințe avansate de Microsoft Excel (tabele pivot, formule complexe; VBA – constituie avantaj).\n Abilități de prezentare și comunicare clară a rezultatelor financiare.\n Capacitate de învățare rapidă a proceselor tehnice de producție.\n Autonomie, responsabilitate și inițiativă.\n Cunoștințe de limba engleză la nivel mediu-avansat.\n 4. Responsabilități principale\n Colectarea, analiza și interpretarea datelor financiare relevante pentru procesele de producție.\n Elaborarea rapoartelor periodice privind costurile de producție, rentabilitatea și abaterile față de buget.\n Participarea la stabilirea prețurilor de producție și analiza variațiilor față de estimările inițiale.\n Monitorizarea și optimizarea costurilor pe centre de cost și centre de profit.\n Oferirea de suport financiar altor departamente în procesul de luare a deciziilor economice.\n Propunerea și implementarea măsurilor de reducere a costurilor și de creștere a eficienței.\n Colaborarea cu managerii din producție, achiziții, planificare și logistică pentru validarea costurilor și identificarea oportunităților de economisire.\n Participarea activă la procesele de audit intern și extern.\n Asigurarea acurateței și conformității rapoartelor financiare cu politicile interne și reglementările legale.\n ︂︀​︁︇︁​︃​︁︃︈\nDESCRIEREA POSTULUI1. Studii și pregătire profesionalăStudii superioare finalizate în domeniul economic sau al ingineriei economice (Finanțe,...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -26109,7 +25484,7 @@
    "limbi_sursa": [],
    "descriere": "Căutăm un Senior Buyer talentat și cu experiență pentru a gestiona strategic una dintre categoriile noastre cheie de produse.\n Responsabilitățile postului: \n Strategia Categoriei: Vei dezvolta și implementa strategia comercială pentru o anumită categorie de produse, de la definirea sortimentului, la stabilirea prețurilor și a planului de vânzări.\n Analiza Pieței: Vei monitoriza tendințele pieței, activitatea concurenței și performanța produselor pentru a identifica oportunități de creștere și a optimiza portofoliul de produse.\n Managementul Furnizorilor: Vei negocia contractele și vei construi relații solide cu furnizorii, asigurând cele mai bune condiții de achiziție, termene de livrare și calitate a produselor.\n Profitabilitate și Vânzări: Vei fi responsabil de profitabilitatea categoriei, stabilind marjele comerciale și colaborând cu echipa de vânzări pentru a atinge obiectivele de business.\n Cerințe obligatorii: \n Experiență de minimum 3 ani într-un rol similar de Category Manager sau Senior Buyer.\n Experiență relevantă în industria de materiale de construcții, retail, FMCG sau domenii conexe reprezintă un avantaj.\n Abilități excelente de analiză, negociere și planificare strategică.\n Capacitate de a lucra autonom și de a lua decizii bazate pe date.\n Nivel avansat de cunoaștere a pachetului MS Office, în special Excel.\n Bune abilități de comunicare și relaționare.\n Ce oferim: \n Un pachet salarial competitiv, bonusat în funcție de performanță.\n Oportunitatea de a gestiona o categorie de produse într-o companie stabilă și cu o creștere solidă.\n Un mediu de lucru dinamic și colegial.\n De peste 30 de ani, Regata a fost un punct de referință pe piața din România, devenind un lider de necontestat în furnizarea de materiale pentru amenajări interioare și exterioare. Succesul nostru se bazează pe o gamă completă de produse de înaltă calitate, care include gresie și faianță, parchet, uși, materiale de construcții și obiecte sanitare.\n Am transformat viziunea noastră în realitate prin parteneriate solide cu producători de top și prin dedicația de a oferi soluții complete, adaptate fiecărui proiect. Ne mândrim cu faptul că am contribuit la crearea a mii de spații funcționale și estetice, oferind clienților nu doar produse, ci și expertiza necesară pentru a face cele mai bune alegeri. La Regata , experiența și calitatea se împletesc pentru a-ți aduce casa visurilor mai aproape de tine.\n ︂︀​︁︇︁​︃​︁︃︈\nCăutăm un Senior Buyer talentat și cu experiență pentru a gestiona strategic una dintre categoriile noastre cheie de produse. Responsabilitățile...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "comercial",
@@ -26176,7 +25551,7 @@
    ],
    "descriere": "🎯 Cine ești tu ? \n Vorbești fluent una din limbile : spaniolă, italiană, germană si limba engleză (B2). \n Ești curios, organizat și ai o mentalitate comercială.\n Îți place să lucrezi intr-un mediu dinamic și relaționezi cu ușurință.\n Nu ai nevoie de experiență – te formăm noi prin DARE Academy , într-un program intensiv de training și coaching de 4 luni.\n 💼 Ce face un International Trade Specialist ? \nRolul tău este esențial în lanțul nostru comercial – ești cel care transformă informația în oportunitate. \n🔎 Identifici suprastocuri și oportunități comerciale : lichidări, produse aproape de termen, colecții vechi sau comenzi anulate.\n🤝 Lucrezi cu echipele de buying și marketing pentru a pregăti strategii de negociere și abordări comerciale eficiente.\n📊 Analizezi și filtrezi informațiile de piață pentru a propune cele mai bune soluții partenerilor.\n 🎁 Ce îți oferim: \n💶 Salariu fix competitiv\n💶 Bonus lunar între 500 – 800 EUR, în funcție de performanță.\n 📦 Pachet de beneficii flexibile : tichete de masă, asigurare medicală privată, abonament la sală, decont carburant, tichete de vacanță și multe altele.\n 🎓 Training & coaching intensiv timp de 4 luni alături de echipa DARE Academy.\n✈ Călătorii internaționale în Franța și participare la târguri internaționale.\n📈 Plan de carieră clar și oportunități reale de promovare, cu poziții precum Buyer, Manager sau Trainer.\n 🧠 Programe de dezvoltare continuă, cursuri de limbi străine și acces la inițiative strategice internaționale.\n 🌍 Un mediu de lucru multicultural , cu echipe din 9 țări și proiecte globale.\n 🌎 Despre VEO \nVEO Worldwide Services este o companie internațională de clearance cu 20 ani de experiență, parte din grupul NOZ, lider european în destocaj, cu o cifră de afaceri de peste 1 miliard €. \nSuntem peste 1.000 de colegi în 9 țări, și colaborăm cu parteneri din 35 de piețe (Europa si Nordul Africii).\n📦 Misiunea noastră: Ajutam companiile să își valorifice surplusurile, contribuind la o economie globală mai sustenabilă . \n ︂︀​︁︇︁​︃​︁︃︈\n🎯Cine ești tu ?Vorbești fluent una din limbile : spaniolă, italiană, germană si limba engleză (B2).Ești curios, organizat și ai o mentalitate...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "comercial",
@@ -26248,7 +25623,7 @@
    "limbi_sursa": [],
    "descriere": "Despre noi Suntem un grup de societăți din Brașov, specializat în administrarea asociațiilor de proprietari, cu un portofoliu consolidat de clienți și o activitate stabilă.\n Căutăm un profesionist în domeniul financiar-contabil, organizat, responsabil și autonom, care să gestioneze contabilitatea societăților din grup, precum și evidența financiar-contabilă a asociațiilor de proprietari din portofoliu.\nCandidatul ideal \n Studii superioare economice finalizate;\n Experiență de minimum 5 ani în contabilitatea societăților comerciale;\n Cunoștințe solide de contabilitate și fiscalitate;\n Experiență în utilizarea programului SAGA, inclusiv SAGA WEB;\n Cunoștințe privind utilizarea platformei SPV, a sistemului RO e-Factura și gestionarea declarațiilor fiscale;\n Cunoștințe foarte bune de operare Microsoft Excel și Word;\n Capacitate de organizare, prioritizare și gestionare independentă a activității;\n Capacitate de analiză și identificare a soluțiilor;\n Atenție la detalii, responsabilitate și respectarea termenelor.\n Experiența în contabilitatea asociațiilor de proprietari constituie un avantaj, dar nu reprezintă o condiție obligatorie.\nResponsabilitățile postului Contabilitatea societăților din grup: \n Gestionarea integrală a evidenței financiar-contabile;\n Înregistrarea și verificarea documentelor contabile;\n Evidența mijloacelor fixe, a contractelor de leasing și a operațiunilor salariale;\n Verificarea tratamentului fiscal și a deductibilității cheltuielilor;\n Monitorizarea plafoanelor fiscale și a obligațiilor declarative;\n Întocmirea balanțelor de verificare, a declarațiilor fiscale și a situațiilor financiare anuale;\n Gestionarea relației cu instituțiile de profil;\n Informarea proactivă a managementului cu privire la obligațiile fiscale și modificările legislative relevante;\n Întocmirea rapoartelor și situațiilor financiar-contabile necesare managementului.\n Contabilitatea asociațiilor de proprietari: \n Gestionarea evidenței financiar-contabile specifice asociațiilor de proprietari;\n Înregistrarea și verificarea operațiunilor de încasări și plăți;\n Verificarea documentelor justificative și întocmirea registrelor specifice;\n Întocmirea situațiilor financiar-contabile periodice.\n Activități administrative conexe: \n Gestionarea corespondenței specifice activității;\n Organizarea și arhivarea documentelor;\n Întocmirea situațiilor, documentelor și adeverințelor necesare în relația cu clienții și instituțiile publice.\nCe oferim \n Pachet salarial negociabil, corelat cu experiența și competențele profesionale;\n Stabilitate profesională și perspectivă de colaborare pe termen lung;\n Mediu de lucru profesionist și organizat;\n Activitate predictibilă, bazată pe proceduri și fluxuri de lucru existente;\n Instrumente de lucru digitalizate;\n Autonomie în organizarea activității profesionale;\n Posibilitatea încadrării într-o funcție de conducere financiar-contabilă, în funcție de experiență și calificări.\n Activitatea se desfășoară la sediul companiei din Brașov.\n Ne dorim un coleg care apreciază profesionalismul, autonomia și stabilitatea și care își dorește să contribuie la dezvoltarea unei companii pe termen lung.\n Te invităm să aplici dacă îți dorești un rol cu responsabilitate, autonomie și stabilitate profesională. \n ︂︀​︁︇︁​︃​︁︃︈\nDespre noiSuntem un grup de societăți din Brașov, specializat în administrarea asociațiilor de proprietari, cu un portofoliu consolidat de clienți...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -26301,7 +25676,7 @@
    "limbi_sursa": [],
    "descriere": "Angajăm Contabil Junior care își dorește să se dezvolte în domeniul financiar-contabil și care apreciază un mediu de lucru stabil, buna colaborare cu colegii si munca cu sens.\n Prin ceea ce facem sustinem antreprenorii sa creasca afaceri durabile. \n Ne-ar plăcea să ne intalnim si sa ne cunoastem dacă: \n · Ai cunoștințe de contabilitate și legislație fiscal-contabilă\n · Îți place să lucrezi ordonat și să ții lucrurile sub control fără să lași deadline-urile să te afecteze\n · Ai lucrat cu SAGA Software (sau ești dispus(ă) să înveți)\n · Ești deschis(ă) la digitalizare, automatizare și moduri de lucru mai eficiente\n · Te atrage ideea de echipă în care comunicarea și sprijinul sunt normale, nu excepții\n · Ai o atitudine calmă, echilibrată și orientată spre învățare si dezvoltare\n Ce vei face la noi: \n · Înregistrări contabile zilnice în SAGA Software\n · Pregătirea și verificarea documentelor\n · Sprijin în realizarea declarațiilor fiscale\n · Lucru cu proceduri clare și logice\n · Implicare treptată în procese de digitalizare și optimizare\n · Dezvoltare profesionala prin participarea la cursuri de specialitate, dezbateri interne, acces la platforme dedicate\n Ce oferim: \n · Un ritm de lucru stabil, fără presiuni inutile\n · Un mediu în care ești încurajat(ă) să înveți, să pui întrebări și să evoluezi\n · Proces intern organizat, bazat pe claritate, nu pe haos\n · Digitalizare reală, care îți face munca mai ușoară\n · O echipă prietenoasă, cu așteptări realiste\n · Oportunitatea de a crește profesional într-un cabinet cu standarde înalte\n ︂︀​︁︇︁​︃​︁︃︈\nAngajăm Contabil Junior care își dorește să se dezvolte în domeniul financiar-contabil și care apreciază un mediu de lucru stabil, buna colaborare...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -26354,7 +25729,7 @@
    "limbi_sursa": [],
    "descriere": "/misk/personalize/img/9/9/99271164-1795505904.jpg\ncontabil senior\ncontabil brasov\nservicii financiare\ncontabilitate\nKontas Management SRL este o firma de contabilitate din Bucuresti care ofera servicii de...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -26407,7 +25782,7 @@
    "limbi_sursa": [],
    "descriere": "- Studii superioare în domeniul economic Finanțe/Contabilitate︂︀​︁︇︁​︃​︁︃︈\n- Cunostințe temeinice în domeniul financiar - contabil și audit\n- Minim 5 ani de experiență consecutiva relevantă pe aceeasi functie, intr-o firma de productie de notorietate, cu o cifra de afaceri de peste 10 milioane euro si peste 100 angajati\n - Organizarea, coordonarea şi controlul activităţii de gestiune contabilă şi evidenţa financiar - contabilă a societăţii in conformitate cu reglementările legale în vigoare\n- Întocmirea şi verificarea balanţei si a bilanţului anual, a inventarului societăţii, a registrelor si a jurnalelor contabile.\n- Urmărirea permanenta a legislaţiei din domeniul financiar-contabil, fiscal şi asigură respectarea acesteia\n- Calculul obligatiilor fiscale ale firmei, întocmirea si transmiterea declarațiilor fiscale, in conformitate cu reglementările legale în vigoare\n- Verificarea corectitudinii înregistrării documentelor justificative în programele informatice de evidenta contabila si de gestiune\n- Verificarea lunară a corectitudinii calculelor privind salariile angajatilor, a retinerilor, a altor drepturi de plata catre salariati cat si a taxelor si impozitelor datorate catre autoritati in legatura cu personalul.\n- Reprezentarea societatii alături de Administrator în raporturile cu autorităţile centrale şi locale şi în special cu ANAF.\n- Întocmirea situaţiilor financiare şi a rapoartelor solicitate de Administratorul societatii.\n- Asigurarea întocmirii şi arhivarea documentelor justificative şi a registrelor contabile conform cu legislaţia în vigoare.\n- Verificarea pontajului lunar, organizarea acordarii concediului de odihnă şi a zilelor libere pentru personalul din subordine.\n- Stabilirea conform structurii organizatorice şi a ROF, a sarcinilor şi a responsabilităţilor personalului din subordine.\n S.C. CROCO S.R.L. este lider in Romania, la produsele: “Brezel”, “Crackers”, “Sticks” si “Petit Beurre”. avand o prezenta permanenta pe piata de la infiintare (octombrie 1994) si pana in prezent. Din octombrie 2020, S.C CROCO S.R.L este producator si de pufuleti, pernute cu ciocolata, covrigei si snacks-uri.\nCroco este marca inregistrata din 1994.\nSite: www.croco.ro\nFacebook: https://www.facebook.com/croco.srl/\n- Studii superioare în domeniul economic Finanțe/Contabilitate\n- Cunostințe temeinice în domeniul financiar - contabil și audit\n- Minim 5 ani de...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -26465,7 +25840,7 @@
    ],
    "descriere": "Suntem in cautarea unui nou membru al echipei de audit, din cadrul departamentului nostru de audit, care este dornic sa se dezvolte dar si sa aplice cunostintele dobandite. Utilizam programele INFLO si DataSnipper/Uplink pentru desfasurarea misiunilor de audit si suntem deschisi sa utilizam tehnologia bazata pe AI pentru a facilita si eficientiza munca de audit. \n Ne dorim sa fie deschis la utilizarea tehnologiei, responsabil si interesat sa colaboreze cu toti membrii echipei de audit.\n Descriere job: \n- absolvent al unei facultati cu profil economic;\n- cunoasterea standardelor de audit ISA conform experientei solicitate de minim 3 ani;\n- minim 3 ani in misiuni de audit financiar cu deprinderea experientei in efectuarea testelor de audit si intocmirea foilor de lucru, inclusiv elaborarea concluziei;\n- candidat la ACCA ori CAFR/ASPAAS ,se considera un avantaj;\n- participarea la misiunile de audit - in cadrul companiei noastre va utiliza INFLO si DataSnipper;\n- cunostinte avansate de excel;\n- abilitati bune de comunicare;\n- limba engleza nivel B2/C1 - toate foile de lucru sunt intocmite in limba engleza;\n- avem 2 birouri : Bucuresti - Timpuri Noi Offices si Brasov in cladirea Brasov Business Park;\n- se lucreza in sistem hybrid :20% la birou si 80% la client ori remote;\n- mediul de lucru similar BIG4 dar cu un buget de timp liber mai generos.\n Beneficii :\n tichete de masa, prime de vacanta, bonusuri anuale de performanta,\n ultima Vineri din luna - zi scurta, teambuilding anual, \n facilitati de sport, abonament bookster etc\n Kreston Romania ofera servicii de contabilitate, audit, consulatanta fiscala, salarizare companiilor internationale cu subsidiare in Romania, companiilor locale, organizatiilor non-profit si persoanelor fizice in domeniul afacerilor, impozite si taxe. Avem 2 birouri in Bucuresti si Brasov si ne dorim sa ne extindem la nivel national.\n Ca membru a Kreston International - retea de firme de consultanta, situata in Top 12 retele internationale de profil - oferim suport global in birouri din 125 de tari, cu peste 25.000 de profesionisti dedicati.\n Oferim o gama completa de servicii de contabilitate, audit, consultanta fiscala si salarizare, care vor ajuta clientii sa isi atinga obiectivele personale si de afaceri.\n Dorim ca toti angajatii nostri sa fie rasplatiti pentru munca lor si sa se bucure de un stil de viata echilibrat printr-un pachet de beneficii special conceput sa raspunda nevoilor acestora.\n Suntem cu adevarat mandri de reputatia pe care am construit-o si suntem recunoscatori pentru faptul ca oamenii nostri sunt mai puternici în fiecare zi.\n Sustinem tinerii si ii incurajam sa se dezvolte profesional prin programe de internship atractive.\n Te asteptam alaturi de echipa noastra!\n ︂︀​︁︇︁​︃​︁︃︈\nSuntem in cautarea unui nou membru al echipei de audit, din cadrul departamentului nostru de audit, care este dornic sa se dezvolte dar si sa aplice...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "audit",
@@ -26533,7 +25908,7 @@
    ],
    "descriere": "Responsabilitati: \n Auditorul participa alaturi de membrii echipei la realizarea in bune conditii a misiunilor de audit financiar. Isi insuseste metodologiile si participa la aplicarea acestora conform practicilor si standardelor interne fiind subordonat unui Manager. Asadar, noul nostru coleg va trebui sa: \n Coordoneze si sa participe la misiuni de audit financiar (planificare si executie) conform standardelor de audit (ISA); \n Participe la evaluarea riscurilor semnificative și la stabilirea procedurilor de audit adecvate; \n Delege, indrume, supervizeze si revizuiasca activitatile in cadrul echipei de audit, conform pregătirii colegilor din echipa; \n Mentina o buna legatura cu clientii, sa comunice eficient si in timp util; \n Respecte deadline-urile asumate in cadrul misiunilor de audit la care participa; \n Semnaleze prompt orice elemente/situatii ce prin natura sau amploarea lor pot avea consecinte negative asupra realizarii in conditii corespunzatoare a misiunii incredintate si in limitele de timp stabilite cu coordonatorul direct; \n Aduca la cunostinta coordonatorului echipei orice situatie ce poate conduce la un conflict de interese si o lezare a independentei, in raport cu clientul pentru care lucreaza; \n Pastreze caracterul confidential al informatiilor la care are acces pe parcursul desfasurarii activitatii atat in cadrul companiei cat si in relatia directa cu clientii/tertii. \n Cerințe: \n Studii superioare (Contabilitate, Finanțe, Audit sau domenii conexe); constituie avantaj - certificări profesionale (ASPAAS, CAFR, ACCA, sau echivalent); \n Limba engleza - nivel avansat; \n Experienta relevanta de minim 5 ani in audit financiar; \n Cunostinte foarte bune de contabilitate si a cadrului de raportare financiara RAS (IFRS - constituie avantaj); \n Utilizare avansată MS Office (Excel), cunostinte privind utilizarea softurilor specifice de audit / instrumente de analiza a datelor si abilitați de lucru cu baze de date extrase din ERP (SAP, Oracle etc); \n Gandire analitica, orientare spre detalii; \n Capacitatea de a gestiona mai multe proiecte simultan si de a lucra cu termene limita; \n Competente de comunicare scrisa si verbala la nivel profesionist; \n Beneficii: \n Sprijin pentru dezvoltarea profesionala, inclusiv acoperirea costurilor pentru certificari, asociatii profesionale si cursuri de limbi straine.\n Buget flexibil de beneficii, pe care il poti utiliza in functie de preferintele tale.\n Tichete de masa, pe langa bugetul flexibil de beneficii.\n Abonament medical la o clinica privata.\n Model de lucru hibrid si birou situat intr-o zona centrala.\n Program de lucru flexibil, care iti ofera autonomie in organizarea activitatii.\n Oportunitatea de a lucra la proiecte complexe si de a colabora cu profesionisti cu experienta.\n ︂︀​︁︇︁​︃​︁︃︈\nResponsabilitati:Auditorul participa alaturi de membrii echipei la realizarea in bune conditii a misiunilor de audit financiar. Isi insuseste metodologiile...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "audit",
@@ -26605,7 +25980,7 @@
    ],
    "descriere": "Join our Finance Operations team and contribute to accurate financial reporting, account reconciliations, and closing activities. You will help maintain data integrity, support process improvements, and collaborate with cross-functional teams to deliver high-quality financial services.\n Job location \n Bucharest or Brasov, fully office-based for the first 6 months, followed by a hybrid setup. Monday to Friday, 09:00–18:00.\n Your mission \n Prepare and maintain accurate financial information in line with reporting requirements;\n Perform account analyses and reconciliations while ensuring ownership of the standard chart of accounts;\n Support month-end and year-end closing activities in compliance with internal controls and accounting standards;\n Identify and resolve discrepancies through preventive quality controls and corrective actions;\n Contribute to process improvement initiatives that enhance efficiency and accuracy.\n Required Qualifications \n Hungarian & English - B2;\n High school diploma;\n Minimum 1 year experience in finance roles such as General Ledger, Record to Report;\n Ability to communicate effectively and collaborate within a team environment;\n Ability to manage urgent matters with a proactive and reliable approach.\n Preferred Qualifications \n Bachelor’s degree;\n Experience collaborating with cross-functional teams;\n Experience supporting coordination activities and providing team guidance when required;\n Continuous improvement mindset and interest in process optimization.\n Employee Benefits – Be well, work well, live well \n Private medical and dental coverage through Regina Maria.\n Flexible benefits package via Benefit Online, including vouchers, transportation, wellness, and cultural activities.\n 23 vacation days, with additional days awarded through our loyalty program.\n Additional private pension plan starting from the second month of employment.\n Access to extensive learning, training, and career development opportunities.\n Well-being support, including psychological counseling and premium wellness apps.\n Life insurance coverage for you and your loved ones.\n Flexible working hours, depending on project requirements.\n Discover the full range of Accenture benefits here: https://www.accenture.com/ro-en/careers/local/benefits\n You can apply here: https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/General-Ledger-with-Hungarian_R00375511\n ︂︀​︁︇︁​︃​︁︃︈\nJoin our Finance Operations team and contribute to accurate financial reporting, account reconciliations, and closing activities. You will help maintain...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "finante",
@@ -26684,7 +26059,7 @@
    ],
    "descriere": "🚛 MANO EUROPA ANGAJEAZĂ – COORDONATOR TRANSPORT\n 📍 Locație: Brașov \n MANO EUROPA își mărește echipa și caută un Coordonator Transport organizat, responsabil și orientat spre soluții.\n Suntem o companie de transport internațional în continuă dezvoltare, cu o flotă modernă de 40 de camioane MAN noi și proiecte în plină extindere.\n ✅ Ce căutăm:\n Experiență de minimum 1 an în transportul rutier;\n Cunoștințe de limba engleză;\n Cunoștințe bune de operare PC și Microsoft Office (Excel, Word, Outlook); \n Experiență în utilizarea burselor de transport; \n Capacitate de organizare și coordonare a activității de transport;\n Abilități de comunicare și rezolvare rapidă a situațiilor operative;\n Seriozitate, implicare și spirit de echipă.\n 💼 Ce oferim:\n 💰 Venit NET: 7.000 – 12.000 RON/lună \n 🍽 Tichete de masă;\n ⛽ Card de combustibil;\n 🚗 Mașină de serviciu după minimum 6 luni;\n 🎁 Bonus de vechime;\n 📈 Posibilități de dezvoltare profesională într-o companie în creștere.\n 🕘 Program de lucru:\n Luni – Vineri | 09:00 – 17:30 , cu pauză de masă.\n Activitatea se desfășoară la sediul companiei din Brașov.\n 📩 Cum poți aplica?\n 📧 Trimite CV-ul \n Dacă ai experiență în transporturi, îți place să găsești soluții și vrei să faci parte dintr-o echipă dinamică, te așteptăm alături de noi!\n MANO EUROPA – Creștem împreună! 🚛 \n ︂︀​︁︇︁​︃​︁︃︈\n🚛 MANO EUROPA ANGAJEAZĂ – COORDONATOR TRANSPORT📍 Locație: BrașovMANO EUROPA își mărește echipa și caută un Coordonator Transport organizat,...",
    "prima_data": "2026-12-04T05:07:42+00:00",
-   "ultima_data": "2026-12-04T05:07:42+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
    "activ": true,
    "sal_din_descriere": false,
    "tip": "supply",
@@ -27151,22 +26526,288 @@
    "alte_surse": [
     "BestJobs"
    ]
+  },
+  "olx:312664129": {
+   "id": "olx:312664129",
+   "sursa": "OLX",
+   "titlu": "International Trade Specialist cu limba germană - VEO Brașov",
+   "firma": "DARE TALENT DEVELOPMENT SRL",
+   "firma_confirmata": true,
+   "orase": [
+    "Brasov"
+   ],
+   "zona": "brasov",
+   "zone": [
+    "brasov"
+   ],
+   "url": "https://www.olx.ro/oferta/loc-de-munca/international-trade-specialist-cu-limba-germana-veo-brasov-IDl9UdP.html",
+   "salariu_text": "",
+   "sal_min": null,
+   "sal_max": null,
+   "publicat": "2026-12-04T16:09:12+02:00",
+   "reimprospatat": "2026-12-04T16:13:37+02:00",
+   "expira": "2027-01-03T16:09:13+02:00",
+   "descriere": "Program: Program normal\nDespre VEO \n VEO Worldwide Services este o companie internațională de clearance cu 20 de ani de experiență , parte din grupul NOZ , lider european în destocaj, cu o cifră de afaceri de peste 1 miliard € . Suntem peste 1.000 de colegi în 9 țări , și colaborăm cu parteneri din 35 de piețe (Europa si Nordul Africii) .\n Misiunea noastră: Ajutam companiile să își valorifice surplusurile, contribuind la o economie globală mai sustenabilă .\n Cine ești tu \n Vorbești fluent germană .\n Ești curios, organizat și ai o mentalitate comercială.\n Îți place să lucrezi intr-un mediu dynamic si relationezi cu usurinta.\n Nu ai nevoie de experiență – te formăm noi prin DARE Academy , printr-un program intensiv de training și coaching de 4 luni.\n Ce face un International Trade Specialist \n Rolul tău este esențial în lanțul nostru comercial – ești cel care transformă informația în oportunitate .\n Identifici suprastocuri și oportunități comerciale : lichidări, produse aproape de termen, colecții vechi sau comenzi anulate.\n Lucrezi cu echipele de buying și marketing pentru a pregăti strategii de negociere și abordări comerciale eficiente.\n Analizezi și filtrezi informațiile de piață pentru a propune cele mai bune soluții partenerilor.\n Ce îți oferim \n Salariu de bază ;\n Bonus lunar între 500 – 800 EUR , în funcție de performanță.\n Pachet de beneficii flexibile : tichete de masă, asigurare medicală privată, abonament la sală, decont carburant, tichete de vacanță și multe altele.\n Training & coaching intensiv timp de 4 luni alături de echipa DARE Academy ,.\n Călătorii internaționale în Franța și participare la târguri internaționale ..\n Plan de carieră clar și oportunități reale de promovare , cu poziții precum Buyer, Manager sau Trainer.\n Programe de dezvoltare continuă , cursuri de limbi străine și acces la inițiative strategice internaționale.\n Un mediu de lucru multicultural, cu echipe din 9 țări și proiecte globale.",
+   "prima_data": "2026-12-04T17:55:02+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
+   "activ": true,
+   "sal_din_descriere": false,
+   "tip": "comercial",
+   "nivel": "junior",
+   "etichete": [
+    "junior",
+    "altă limbă",
+    "program bun",
+    "abonament medical",
+    "tichete de masă",
+    "agenție"
+   ],
+   "motive": [
+    {
+     "p": 10,
+     "t": "Zona: Brașov și împrejurimi"
+    },
+    {
+     "p": 6,
+     "t": "Potrivit pentru junior („te formam”)"
+    },
+    {
+     "p": -10,
+     "t": "Cere limba germană (scris în titlu)"
+    },
+    {
+     "p": 8,
+     "t": "Program de zi / L–V („program normal”)"
+    },
+    {
+     "p": 4,
+     "t": "Abonament medical / asigurare de sănătate"
+    },
+    {
+     "p": 2,
+     "t": "Tichete de masă"
+    },
+    {
+     "p": 0,
+     "t": "Salariul nu e scris în anunț"
+    },
+    {
+     "p": -6,
+     "t": "Agenție de recrutare, nu angajatorul direct"
+    }
+   ],
+   "scor": 64,
+   "verdict": "Merită verificat",
+   "exclus": null,
+   "firma_cheie": "dare talent development",
+   "dublura_lui": "olx:311516479"
+  },
+  "olx:312663984": {
+   "id": "olx:312663984",
+   "sursa": "OLX",
+   "titlu": "International Category Buyer VEO cu limba germană - Brașov",
+   "firma": "DARE TALENT DEVELOPMENT SRL",
+   "firma_confirmata": true,
+   "orase": [
+    "Brasov"
+   ],
+   "zona": "brasov",
+   "zone": [
+    "brasov"
+   ],
+   "url": "https://www.olx.ro/oferta/loc-de-munca/international-category-buyer-veo-cu-limba-germana-brasov-IDl9Ubu.html",
+   "salariu_text": "",
+   "sal_min": null,
+   "sal_max": null,
+   "publicat": "2026-12-04T16:04:24+02:00",
+   "reimprospatat": "2026-12-04T16:08:44+02:00",
+   "expira": "2027-01-03T16:04:25+02:00",
+   "descriere": "Program: Program normal\nVEO Worldwide Services este o companie internațională specializată în valorificarea stocurilor, cu aproape 20 de ani de experiență, parte din Universul NOZ – liderul european în destocare, cu o cifră de afaceri anuală de peste 1 miliard de euro.\n Suntem o echipă de peste 1.000 de colegi în 9 țări, colaborând cu parteneri din 35 de piețe din Europa și Africa de Nord.\n Misiunea noastră : ajutăm companiile să valorifice surplusul de stocuri, contribuind la o economie globală mai sustenabilă — în timp ce construim cariere cu adevărat relevante.\n Cine ești tu \n Vorbești limbile germană și engleză (minim nivel intermediar - B2) . \n Ești curios, organizat și ai o mentalitate comercială.\n Îți place să lucrezi într-un mediu dinamic și să construiești relații cu ușurință.\n Acesta este un rol dinamic, ideal pentru candidați cu 1–2 ani experiență în vânzări, achiziții sau roluri comerciale .\n Ce face un International Category Buyer \n Rolul tău este esențial pentru operațiunile noastre comerciale — tu ești cel care transformă informația în oportunitate.\n Contactezi furnizori potențiali și existenți pentru a explora oportunități de colaborare și menții follow-up-uri regulate.\n Pregătești dosare de achiziție cu toate detaliile necesare pentru evaluarea produselor și le prezinți echipelor de produs/marketing.\n Negociezi condițiile de achiziție cu furnizorii (preț, cantitate, plată, transport) în conformitate cu ghidurile interne.\n Participi la târguri comerciale, conferințe și vizite la furnizori pentru a promova conceptul de lichidare a stocurilor și pentru a extinde rețeaua de furnizori.\n Construiești și menții relații solide atât cu furnizorii, cât și cu echipele interne (marketing, financiar, logistică).\n Ce îți oferim \n Salariu de bază ;\n Bonus lunar net în funcție de performanță: între 700 – 2500 EUR ;\n Pachet flexibil de beneficii: tichete de masă, asigurare medicală privată, decont combustibil, vouchere de vacanță, și multe altele ;\n Training intensiv & coaching alături de echipa DARE Academy ;\n Programe de recunoaștere și recompensare , plus bonusuri acordate pe loc ;\n Călătorii internaționale în Franța și participare la târguri comerciale globale și întâlniri cu furnizori ;\n Plan clar de carieră și oportunități reale de creștere , inclusiv roluri precum: Team Manager, Coach, Business Unit Developer, misiuni internaționale (peste 170 de roluri diferite în VEO) ; \n Programe continue de dezvoltare , cursuri de limbi străine și acces la inițiative strategice internaționale și tendințe globale de business ;\n Mediu de lucru multicultural , cu echipe din 9 țări și proiecte globale ;\n Aplică acum și transformă-ți ambiția într-o carieră internațională , unde dezvoltarea ta este misiunea noastră.",
+   "prima_data": "2026-12-04T17:55:02+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
+   "activ": true,
+   "sal_din_descriere": false,
+   "tip": "comercial",
+   "nivel": "junior",
+   "etichete": [
+    "junior",
+    "altă limbă",
+    "program bun",
+    "abonament medical",
+    "tichete de masă",
+    "agenție"
+   ],
+   "motive": [
+    {
+     "p": 10,
+     "t": "Zona: Brașov și împrejurimi"
+    },
+    {
+     "p": 6,
+     "t": "Potrivit pentru junior (cere 1 an de experiență)"
+    },
+    {
+     "p": -10,
+     "t": "Cere limba germană (scris în titlu)"
+    },
+    {
+     "p": 8,
+     "t": "Program de zi / L–V („program normal”)"
+    },
+    {
+     "p": 4,
+     "t": "Abonament medical / asigurare de sănătate"
+    },
+    {
+     "p": 2,
+     "t": "Tichete de masă"
+    },
+    {
+     "p": 0,
+     "t": "Salariul nu e scris în anunț"
+    },
+    {
+     "p": -6,
+     "t": "Agenție de recrutare, nu angajatorul direct"
+    }
+   ],
+   "scor": 64,
+   "verdict": "Merită verificat",
+   "exclus": null,
+   "firma_cheie": "dare talent development",
+   "dublura_lui": "olx:311517958"
+  },
+  "ejobs:99290633": {
+   "id": "ejobs:99290633",
+   "sursa": "eJobs",
+   "titlu": "Purchasing specialist / Specialist Achizitii",
+   "firma": "AME HR SOLUTION S.R.L.",
+   "firma_confirmata": true,
+   "orase": [
+    "Brașov",
+    "Săcele (Brașov)",
+    "Zărnești (Brașov)",
+    "Cristian (Brașov)"
+   ],
+   "zona": "brasov",
+   "zone": [
+    "brasov",
+    "judet"
+   ],
+   "url": "https://www.ejobs.ro/user/locuri-de-munca/purchasing-specialist-specialist-achizitii/99290633",
+   "salariu_text": "",
+   "sal_min": null,
+   "sal_max": null,
+   "publicat": "2026-12-04T09:31:26+02:00",
+   "expira": "2027-01-03T00:00:00Z",
+   "nivel_sursa": "Mid-Level (2-5 ani)",
+   "hibrid_sursa": false,
+   "limbi_sursa": [
+    "engleza"
+   ],
+   "descriere": "Program de lucru: Luni – Vineri, 08:00 – 16:30\n Cerințe: \n Cunoștințe bune de Microsoft Excel\n Limba engleză la nivel conversațional și profesional\n Experiență de minimum 3 ani în domeniul achizițiilor\n Experiență în identificarea, evaluarea și dezvoltarea relațiilor cu furnizorii\n Experiență în negocierea prețurilor, a termenelor comerciale și a condițiilor contractuale\n Capacitatea de a analiza și compara ofertele din punct de vedere tehnic și comercial\n Cunoștințe de utilizare a unui sistem ERP (experiența cu Microsoft Dynamics AX constituie un avantaj)\n Capacitate de organizare, prioritizare și gestionare simultană a mai multor solicitări\n Proactivitate, autonomie și orientare către identificarea soluțiilor și optimizarea costurilor.\n Rolul tau: \n Gestionarea activităților de achiziții, dezvoltarea bazei de furnizori, identificarea de alternative de aprovizionare și optimizarea costurilor.\n Ce oferim: \n Pachet salarial discutat în cadrul interviului\n Bonuri de masă: 40 lei/zi\n Prime de sărbători\n Pachet servicii medicale\n Transport asigurat din Brașov și decontarea combustibilului pentru salariații care utilizează autoturismul personal și au domiciliul în afara municipiului Brașov.\n ︈︆​︁︂︅​︂︇​︁︈︃\nProgram de lucru: Luni – Vineri, 08:00 – 16:30Cerințe:Cunoștințe bune de Microsoft ExcelLimba engleză la nivel conversațional și...",
+   "prima_data": "2026-12-04T17:55:02+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
+   "activ": true,
+   "sal_din_descriere": false,
+   "tip": "comercial",
+   "nivel": "mediu",
+   "etichete": [
+    "program bun",
+    "tichete de masă",
+    "agenție"
+   ],
+   "motive": [
+    {
+     "p": 10,
+     "t": "Zona: Brașov și împrejurimi"
+    },
+    {
+     "p": -3,
+     "t": "Cere minim 3 ani de experiență"
+    },
+    {
+     "p": 8,
+     "t": "Program de zi / L–V („08:00 – 16:30, luni – vineri”)"
+    },
+    {
+     "p": 2,
+     "t": "Tichete de masă"
+    },
+    {
+     "p": 0,
+     "t": "Salariul nu e scris în anunț"
+    },
+    {
+     "p": -6,
+     "t": "Agenție de recrutare, nu angajatorul direct"
+    }
+   ],
+   "scor": 61,
+   "verdict": "Merită verificat",
+   "exclus": null,
+   "firma_cheie": "ame hr solution",
+   "si_in": [],
+   "alte_surse": []
+  },
+  "ejobs:99290363": {
+   "id": "ejobs:99290363",
+   "sursa": "eJobs",
+   "titlu": "Contabil economist",
+   "firma": "IAR SA",
+   "firma_confirmata": true,
+   "orase": [
+    "Ghimbav"
+   ],
+   "zona": "brasov",
+   "zone": [
+    "brasov"
+   ],
+   "url": "https://www.ejobs.ro/user/locuri-de-munca/contabil-economist/99290363",
+   "salariu_text": "",
+   "sal_min": null,
+   "sal_max": null,
+   "publicat": "2026-12-04T07:37:08+02:00",
+   "expira": "2026-12-13T00:00:00Z",
+   "nivel_sursa": "Mid-Level (2-5 ani)",
+   "hibrid_sursa": false,
+   "limbi_sursa": [
+    "engleza",
+    "franceza"
+   ],
+   "descriere": "Căutăm o persoană cu experiență practică în domeniul economico-financiar, preferabil dobândită într-o companie de producție, care să contribuie la întocmirea situațiilor economice, urmărirea execuției bugetare și realizarea raportărilor financiare.\n Principalele responsabilități \n participă la întocmirea și fundamentarea bugetului de venituri și cheltuieli, precum și a rectificărilor bugetare;\n întocmește situații privind execuția bugetară și centralizează datele necesare raportărilor periodice;\n realizează analize comparative între indicatorii bugetați și cei realizați;\n calculează și urmărește indicatori economico-financiari pe baza datelor contabile;\n întocmește situații și rapoarte privind veniturile, cheltuielile și rezultatele financiare;\n participă la pregătirea documentațiilor și raportărilor specifice guvernanței corporative;\n verifică și corelează informațiile economice primite de la celelalte compartimente;\n pregătește centralizatoare, situații de sinteză și documentații solicitate de conducerea departamentului financiar-contabil;\n participă la activitățile curente ale serviciului, potrivit atribuțiilor postului;\n lucrează corect, organizat și cu atenție la detalii;\n înțelege informațiile economice cu care lucrează și poate explica rezultatele calculelor efectuate;\n are inițiativă și capacitatea de a rezolva independent sarcinile repartizate;\n poate gestiona simultan mai multe lucrări și respectă termenele;\n dovedește seriozitate, responsabilitate și disponibilitate pentru învățare.\n ︈︆​︁︂︅​︂︇​︁︈︃\nCăutăm o persoană cu experiență practică în domeniul economico-financiar, preferabil dobândită într-o companie de producție, care să contribuie...",
+   "prima_data": "2026-12-04T17:55:02+00:00",
+   "ultima_data": "2026-12-04T17:55:02+00:00",
+   "activ": true,
+   "sal_din_descriere": false,
+   "tip": "finante",
+   "nivel": "mediu",
+   "etichete": [
+    "altă limbă"
+   ],
+   "motive": [
+    {
+     "p": 10,
+     "t": "Zona: Brașov și împrejurimi"
+    },
+    {
+     "p": -6,
+     "t": "Cere limba franceză"
+    },
+    {
+     "p": 0,
+     "t": "Salariul nu e scris în anunț"
+    }
+   ],
+   "scor": 54,
+   "verdict": "Merită verificat",
+   "exclus": null,
+   "firma_cheie": "iar",
+   "si_in": [],
+   "alte_surse": []
   }
  },
  "rulari": [
-  {
-   "data": "2026-10-18T08:48:24+00:00",
-   "surse": {
-    "ejobs": "eroare: HTTP 403 la https://api.ejobs.ro/jobs?page=1&pageSize=50&q=planificator&filters.counties=9",
-    "bestjobs": 144,
-    "linkedin": 51,
-    "edujobs": 5,
-    "posturi": 5,
-    "anofm": 13,
-    "hipo": 3,
-    "recenzii": 125
-   }
-  },
   {
    "data": "2026-10-19T09:49:13+00:00",
    "surse": {
@@ -27855,9 +27496,16 @@
     "hipo": 4,
     "recenzii": 155
    }
+  },
+  {
+   "data": "2026-12-04T17:55:02+00:00",
+   "surse": {
+    "olx": 10,
+    "ejobs": 22
+   }
   }
  ],
- "actualizat": "2026-12-04T05:07:42+00:00",
+ "actualizat": "2026-12-04T17:55:02+00:00",
  "firme": {
   "visual ev": {
    "nume": "VISUAL EV DISTRIBUTION S.R.L.",
